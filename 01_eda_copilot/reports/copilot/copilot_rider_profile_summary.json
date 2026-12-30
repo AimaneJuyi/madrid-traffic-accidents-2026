@@ -1,0 +1,306 @@
+{
+  "dataset": "processed\\traffic_accidents_working.csv",
+  "unit": "person record",
+  "group_definitions": {
+    "A": "is_cyclist == True",
+    "C": "is_bicycle_accident == False"
+  },
+  "denominators": {
+    "A": 959,
+    "C": 31795
+  },
+  "small_category_threshold": 10,
+  "small_category_policy": "Within each variable and group, categories with fewer than 10 records are combined as Other/rare, except Desconocido and Missing, which remain separate.",
+  "variables": {
+    "rango_edad": {
+      "A": {
+        "denominator": 959,
+        "missing_count": 0,
+        "unknown_count": 20,
+        "merged_categories": {
+          "De 6 a 9 años": 3,
+          "De 70 a 74 años": 9,
+          "Menor de 5 años": 6
+        },
+        "categories": {
+          "De 25 a 29 años": {
+            "count": 142,
+            "within_group_share_pct": 14.81,
+            "denominator": 959
+          },
+          "De 30 a 34 años": {
+            "count": 126,
+            "within_group_share_pct": 13.14,
+            "denominator": 959
+          },
+          "De 21 a 24 años": {
+            "count": 121,
+            "within_group_share_pct": 12.62,
+            "denominator": 959
+          },
+          "De 18 a 20 años": {
+            "count": 76,
+            "within_group_share_pct": 7.92,
+            "denominator": 959
+          },
+          "De 40 a 44 años": {
+            "count": 72,
+            "within_group_share_pct": 7.51,
+            "denominator": 959
+          },
+          "De 35 a 39 años": {
+            "count": 72,
+            "within_group_share_pct": 7.51,
+            "denominator": 959
+          },
+          "De 50 a 54 años": {
+            "count": 57,
+            "within_group_share_pct": 5.94,
+            "denominator": 959
+          },
+          "De 45 a 49 años": {
+            "count": 49,
+            "within_group_share_pct": 5.11,
+            "denominator": 959
+          },
+          "De 15 a 17 años": {
+            "count": 45,
+            "within_group_share_pct": 4.69,
+            "denominator": 959
+          },
+          "De 55 a 59 años": {
+            "count": 44,
+            "within_group_share_pct": 4.59,
+            "denominator": 959
+          },
+          "De 60 a 64 años": {
+            "count": 40,
+            "within_group_share_pct": 4.17,
+            "denominator": 959
+          },
+          "De 10 a 14 años": {
+            "count": 29,
+            "within_group_share_pct": 3.02,
+            "denominator": 959
+          },
+          "De 65 a 69 años": {
+            "count": 28,
+            "within_group_share_pct": 2.92,
+            "denominator": 959
+          },
+          "Más de 74 años": {
+            "count": 20,
+            "within_group_share_pct": 2.09,
+            "denominator": 959
+          },
+          "Desconocido": {
+            "count": 20,
+            "within_group_share_pct": 2.09,
+            "denominator": 959
+          },
+          "Other/rare": {
+            "count": 18,
+            "within_group_share_pct": 1.88,
+            "denominator": 959
+          }
+        }
+      },
+      "C": {
+        "denominator": 31795,
+        "missing_count": 0,
+        "unknown_count": 3711,
+        "merged_categories": {},
+        "categories": {
+          "Desconocido": {
+            "count": 3711,
+            "within_group_share_pct": 11.67,
+            "denominator": 31795
+          },
+          "De 45 a 49 años": {
+            "count": 3162,
+            "within_group_share_pct": 9.94,
+            "denominator": 31795
+          },
+          "De 30 a 34 años": {
+            "count": 3056,
+            "within_group_share_pct": 9.61,
+            "denominator": 31795
+          },
+          "De 50 a 54 años": {
+            "count": 3052,
+            "within_group_share_pct": 9.6,
+            "denominator": 31795
+          },
+          "De 25 a 29 años": {
+            "count": 3023,
+            "within_group_share_pct": 9.51,
+            "denominator": 31795
+          },
+          "De 40 a 44 años": {
+            "count": 2892,
+            "within_group_share_pct": 9.1,
+            "denominator": 31795
+          },
+          "De 35 a 39 años": {
+            "count": 2814,
+            "within_group_share_pct": 8.85,
+            "denominator": 31795
+          },
+          "De 55 a 59 años": {
+            "count": 2321,
+            "within_group_share_pct": 7.3,
+            "denominator": 31795
+          },
+          "De 21 a 24 años": {
+            "count": 2015,
+            "within_group_share_pct": 6.34,
+            "denominator": 31795
+          },
+          "De 60 a 64 años": {
+            "count": 1652,
+            "within_group_share_pct": 5.2,
+            "denominator": 31795
+          },
+          "De 18 a 20 años": {
+            "count": 913,
+            "within_group_share_pct": 2.87,
+            "denominator": 31795
+          },
+          "De 65 a 69 años": {
+            "count": 854,
+            "within_group_share_pct": 2.69,
+            "denominator": 31795
+          },
+          "Más de 74 años": {
+            "count": 812,
+            "within_group_share_pct": 2.55,
+            "denominator": 31795
+          },
+          "De 70 a 74 años": {
+            "count": 506,
+            "within_group_share_pct": 1.59,
+            "denominator": 31795
+          },
+          "De 10 a 14 años": {
+            "count": 291,
+            "within_group_share_pct": 0.92,
+            "denominator": 31795
+          },
+          "Menor de 5 años": {
+            "count": 276,
+            "within_group_share_pct": 0.87,
+            "denominator": 31795
+          },
+          "De 15 a 17 años": {
+            "count": 255,
+            "within_group_share_pct": 0.8,
+            "denominator": 31795
+          },
+          "De 6 a 9 años": {
+            "count": 190,
+            "within_group_share_pct": 0.6,
+            "denominator": 31795
+          }
+        }
+      }
+    },
+    "sexo": {
+      "A": {
+        "denominator": 959,
+        "missing_count": 0,
+        "unknown_count": 20,
+        "merged_categories": {},
+        "categories": {
+          "Hombre": {
+            "count": 731,
+            "within_group_share_pct": 76.23,
+            "denominator": 959
+          },
+          "Mujer": {
+            "count": 208,
+            "within_group_share_pct": 21.69,
+            "denominator": 959
+          },
+          "Desconocido": {
+            "count": 20,
+            "within_group_share_pct": 2.09,
+            "denominator": 959
+          }
+        }
+      },
+      "C": {
+        "denominator": 31795,
+        "missing_count": 0,
+        "unknown_count": 3656,
+        "merged_categories": {},
+        "categories": {
+          "Hombre": {
+            "count": 18877,
+            "within_group_share_pct": 59.37,
+            "denominator": 31795
+          },
+          "Mujer": {
+            "count": 9262,
+            "within_group_share_pct": 29.13,
+            "denominator": 31795
+          },
+          "Desconocido": {
+            "count": 3656,
+            "within_group_share_pct": 11.5,
+            "denominator": 31795
+          }
+        }
+      }
+    },
+    "tipo_persona": {
+      "A": {
+        "denominator": 959,
+        "missing_count": 0,
+        "unknown_count": 0,
+        "merged_categories": {
+          "Pasajero": 4
+        },
+        "categories": {
+          "Conductor": {
+            "count": 887,
+            "within_group_share_pct": 92.49,
+            "denominator": 959
+          },
+          "Peatón": {
+            "count": 68,
+            "within_group_share_pct": 7.09,
+            "denominator": 959
+          },
+          "Other/rare": {
+            "count": 4,
+            "within_group_share_pct": 0.42,
+            "denominator": 959
+          }
+        }
+      },
+      "C": {
+        "denominator": 31795,
+        "missing_count": 0,
+        "unknown_count": 0,
+        "merged_categories": {},
+        "categories": {
+          "Conductor": {
+            "count": 25686,
+            "within_group_share_pct": 80.79,
+            "denominator": 31795
+          },
+          "Pasajero": {
+            "count": 5140,
+            "within_group_share_pct": 16.17,
+            "denominator": 31795
+          },
+          "Peatón": {
+            "count": 969,
+            "within_group_share_pct": 3.05,
+            "denominator": 31795
+          }
+        }
+      }
+    }
+  }
+}

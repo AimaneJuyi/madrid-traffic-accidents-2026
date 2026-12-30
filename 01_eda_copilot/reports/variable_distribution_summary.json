@@ -1,0 +1,335 @@
+{
+  "dataset_rows": 33322,
+  "groups": {
+    "Bicycle-involved accidents (all people)": 1527,
+    "Other accidents": 31795
+  },
+  "figures": {
+    "hour": {
+      "Bicycle-involved accidents (all people)": {
+        "valid_rows": 1527,
+        "missing_rows": 0,
+        "counts": {
+          "0": 32,
+          "1": 26,
+          "2": 24,
+          "3": 10,
+          "4": 13,
+          "5": 17,
+          "6": 27,
+          "7": 27,
+          "8": 53,
+          "9": 44,
+          "10": 70,
+          "11": 80,
+          "12": 89,
+          "13": 84,
+          "14": 116,
+          "15": 97,
+          "16": 83,
+          "17": 53,
+          "18": 127,
+          "19": 105,
+          "20": 93,
+          "21": 116,
+          "22": 82,
+          "23": 59
+        },
+        "top_categories": [
+          {
+            "category": "18",
+            "count": 127,
+            "share_percent": 8.32
+          },
+          {
+            "category": "14",
+            "count": 116,
+            "share_percent": 7.6
+          },
+          {
+            "category": "21",
+            "count": 116,
+            "share_percent": 7.6
+          }
+        ]
+      },
+      "Other accidents": {
+        "valid_rows": 31795,
+        "missing_rows": 0,
+        "counts": {
+          "0": 794,
+          "1": 549,
+          "2": 384,
+          "3": 323,
+          "4": 261,
+          "5": 381,
+          "6": 593,
+          "7": 996,
+          "8": 1441,
+          "9": 1581,
+          "10": 1576,
+          "11": 1558,
+          "12": 1725,
+          "13": 1979,
+          "14": 2154,
+          "15": 1910,
+          "16": 1863,
+          "17": 2177,
+          "18": 2167,
+          "19": 2078,
+          "20": 1942,
+          "21": 1510,
+          "22": 959,
+          "23": 894
+        },
+        "top_categories": [
+          {
+            "category": "17",
+            "count": 2177,
+            "share_percent": 6.85
+          },
+          {
+            "category": "18",
+            "count": 2167,
+            "share_percent": 6.82
+          },
+          {
+            "category": "14",
+            "count": 2154,
+            "share_percent": 6.77
+          }
+        ]
+      }
+    },
+    "weekday": {
+      "Bicycle-involved accidents (all people)": {
+        "valid_rows": 1527,
+        "missing_rows": 0,
+        "counts": {
+          "Monday": 181,
+          "Tuesday": 202,
+          "Wednesday": 219,
+          "Thursday": 233,
+          "Friday": 238,
+          "Saturday": 229,
+          "Sunday": 225
+        },
+        "top_categories": [
+          {
+            "category": "Friday",
+            "count": 238,
+            "share_percent": 15.59
+          },
+          {
+            "category": "Thursday",
+            "count": 233,
+            "share_percent": 15.26
+          },
+          {
+            "category": "Saturday",
+            "count": 229,
+            "share_percent": 15.0
+          }
+        ]
+      },
+      "Other accidents": {
+        "valid_rows": 31795,
+        "missing_rows": 0,
+        "counts": {
+          "Monday": 4451,
+          "Tuesday": 4727,
+          "Wednesday": 4818,
+          "Thursday": 4862,
+          "Friday": 5124,
+          "Saturday": 4034,
+          "Sunday": 3779
+        },
+        "top_categories": [
+          {
+            "category": "Friday",
+            "count": 5124,
+            "share_percent": 16.12
+          },
+          {
+            "category": "Thursday",
+            "count": 4862,
+            "share_percent": 15.29
+          },
+          {
+            "category": "Wednesday",
+            "count": 4818,
+            "share_percent": 15.15
+          }
+        ]
+      }
+    },
+    "month": {
+      "Bicycle-involved accidents (all people)": {
+        "valid_rows": 1527,
+        "missing_rows": 0,
+        "counts": {
+          "1": 149,
+          "2": 151,
+          "3": 164,
+          "4": 208,
+          "5": 256,
+          "6": 264,
+          "7": 188,
+          "8": 147
+        },
+        "top_categories": [
+          {
+            "category": "6",
+            "count": 264,
+            "share_percent": 17.29
+          },
+          {
+            "category": "5",
+            "count": 256,
+            "share_percent": 16.76
+          },
+          {
+            "category": "4",
+            "count": 208,
+            "share_percent": 13.62
+          }
+        ]
+      },
+      "Other accidents": {
+        "valid_rows": 31795,
+        "missing_rows": 0,
+        "counts": {
+          "1": 4157,
+          "2": 4027,
+          "3": 4431,
+          "4": 4013,
+          "5": 4548,
+          "6": 4417,
+          "7": 3483,
+          "8": 2719
+        },
+        "top_categories": [
+          {
+            "category": "5",
+            "count": 4548,
+            "share_percent": 14.3
+          },
+          {
+            "category": "3",
+            "count": 4431,
+            "share_percent": 13.94
+          },
+          {
+            "category": "6",
+            "count": 4417,
+            "share_percent": 13.89
+          }
+        ]
+      }
+    },
+    "utm_x": {
+      "Bicycle-involved accidents (all people)": {
+        "valid_rows": 1527,
+        "excluded_missing_coordinate_pairs": 0,
+        "excluded_nonpositive_coordinate_pairs": 0,
+        "minimum": 431477.62,
+        "median": 441227.79,
+        "maximum": 452461.44,
+        "most_populated_bins": [
+          {
+            "interval_m": "441,000–441,500",
+            "count": 138,
+            "share_percent": 9.04
+          },
+          {
+            "interval_m": "440,500–441,000",
+            "count": 136,
+            "share_percent": 8.91
+          },
+          {
+            "interval_m": "440,000–440,500",
+            "count": 112,
+            "share_percent": 7.33
+          }
+        ]
+      },
+      "Other accidents": {
+        "valid_rows": 31782,
+        "excluded_missing_coordinate_pairs": 8,
+        "excluded_nonpositive_coordinate_pairs": 5,
+        "minimum": 429068.74,
+        "median": 441879.35,
+        "maximum": 455641.06,
+        "most_populated_bins": [
+          {
+            "interval_m": "441,000–441,500",
+            "count": 2486,
+            "share_percent": 7.82
+          },
+          {
+            "interval_m": "442,500–443,000",
+            "count": 1894,
+            "share_percent": 5.96
+          },
+          {
+            "interval_m": "443,000–443,500",
+            "count": 1826,
+            "share_percent": 5.75
+          }
+        ]
+      }
+    },
+    "utm_y": {
+      "Bicycle-involved accidents (all people)": {
+        "valid_rows": 1527,
+        "excluded_missing_coordinate_pairs": 0,
+        "excluded_nonpositive_coordinate_pairs": 0,
+        "minimum": 4464560.23,
+        "median": 4474243.24,
+        "maximum": 4490351.85,
+        "most_populated_bins": [
+          {
+            "interval_m": "4,472,000–4,472,500",
+            "count": 91,
+            "share_percent": 5.96
+          },
+          {
+            "interval_m": "4,476,000–4,476,500",
+            "count": 89,
+            "share_percent": 5.83
+          },
+          {
+            "interval_m": "4,474,500–4,475,000",
+            "count": 86,
+            "share_percent": 5.63
+          }
+        ]
+      },
+      "Other accidents": {
+        "valid_rows": 31782,
+        "excluded_missing_coordinate_pairs": 8,
+        "excluded_nonpositive_coordinate_pairs": 5,
+        "minimum": 4464184.72,
+        "median": 4474707.0,
+        "maximum": 4489115.91,
+        "most_populated_bins": [
+          {
+            "interval_m": "4,475,500–4,476,000",
+            "count": 1665,
+            "share_percent": 5.24
+          },
+          {
+            "interval_m": "4,471,500–4,472,000",
+            "count": 1653,
+            "share_percent": 5.2
+          },
+          {
+            "interval_m": "4,476,000–4,476,500",
+            "count": 1610,
+            "share_percent": 5.07
+          }
+        ]
+      }
+    }
+  }
+}

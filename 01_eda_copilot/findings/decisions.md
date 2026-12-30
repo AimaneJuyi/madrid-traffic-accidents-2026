@@ -1,0 +1,13 @@
+# Registro de decisiones analíticas
+
+| ID | Fecha | Decisión (aceptar/rechazar/modificar) | Alternativas | Justificación del estudiante | Evidencia asociada |
+|---|---|---|---|---|---|
+| DEC-001 | 2026-11-04 | Aceptar: count distinct accident reports for accident-level questions (time, district, accident type) and person rows for age, sex and severity | Count all rows for every question | Each row is one person, so counting rows would count the same accident several times | `reports/assistant/analysis_report.md` (unit and denominators) |
+| DEC-002 | 2026-11-04 | Aceptar: use within-group percentages, with the denominator of each group shown | Raw counts | The groups differ a lot in size (860 bicycle accidents vs 13,528 others), so raw counts would hide the differences | INS-005 to INS-008 |
+| DEC-003 | 2026-11-04 | Aceptar: keep missing values as their own category and do not impute | Delete rows with missing values; impute | Missing severity is very different between groups (14.39% vs 45.28%); hiding or filling it would mislead | INS-007 |
+| DEC-004 | 2026-11-04 | Modificar: severity charts use records with a recorded severity as denominator, with counts in the hover, and categories sorted alphabetically | Percentages of all rows; an ordinal severity scale | Avoid implying an ordinal scale that was not verified; keep the denominators visible | `reports/rq003_severity_summary.json` |
+| DEC-005 | 2026-11-04 | Aceptar: sensitivity check excluding people with unknown sex or age | None | To test whether unknown demographics explain the severity differences; shares barely changed, but missing severity remains differential | `src/analyze_rq003_unknown_demographic_sensitivity.py` |
+| DEC-006 | 2026-11-04 | Aceptar: keep person rows with possible duplicates | Remove suspected duplicates | There is no person identifier, so real duplicates cannot be told apart from different people with the same attributes | `reports/assistant/analysis_report.md` (limitations) |
+| DEC-007 | 2026-11-04 | Aceptar: keep UTM coordinates, no external basemap, and exclude from the maps the 7 reports with missing or (0,0) coordinates | Convert coordinates; keep the invalid points | The UTM zone and datum were not documented in the project context; invalid points would distort the maps | `src/map_accident_locations.py`; `reports/accident_locations_summary.json` |
+
+Anotación (2026-12-17): DEC-008 to DEC-011 left out because they could not be verified.

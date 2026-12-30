@@ -1,0 +1,126 @@
+{
+  "unit": "one person record from the general traffic-accident file",
+  "input": {
+    "path": "processed\\traffic_accidents_working.csv",
+    "sha256": "a8f1ed4a5c372303041a7c96f3d1cf01058ef5f458792742e893ddebcc36924b",
+    "person_records": 33322
+  },
+  "group_definitions": {
+    "A": "Rows flagged is_cyclist: tipo_vehiculo is bicycle or EPAC.",
+    "B": "All general-file person rows whose num_expediente appears in the bicycle file.",
+    "C": "All general-file person rows whose num_expediente does not appear in the bicycle file."
+  },
+  "missingness": {
+    "definition": "Severity is missing when lesividad is null or blank; the script checks that cod_lesividad has matching missingness.",
+    "groups": {
+      "A": {
+        "person_records": 959,
+        "missing_severity": 138,
+        "missing_severity_percent": 14.39,
+        "severity_recorded_denominator": 821
+      },
+      "B": {
+        "person_records": 1527,
+        "missing_severity": 281,
+        "missing_severity_percent": 18.4021,
+        "severity_recorded_denominator": 1246
+      },
+      "C": {
+        "person_records": 31795,
+        "missing_severity": 14397,
+        "missing_severity_percent": 45.2807,
+        "severity_recorded_denominator": 17398
+      }
+    },
+    "potential_bias": "Missing severity is substantially more common in C than in A or B. If the probability of recording severity is associated with the severity category or differs for other systematic reasons, the observed-category shares may not represent all people in that group. The available fields cannot establish whether missingness is random, so bias cannot be ruled out."
+  },
+  "severity_distributions": {
+    "A": {
+      "label": "Cyclists (A)",
+      "person_records": 959,
+      "missing_severity": 138,
+      "missing_severity_percent": 14.39,
+      "severity_recorded_denominator": 821,
+      "severity_counts": {
+        "Asistencia sanitaria ambulatoria con posterioridad": 41,
+        "Asistencia sanitaria inmediata en centro de salud o mutua": 91,
+        "Asistencia sanitaria sólo en el lugar del accidente": 271,
+        "Atención en urgencias sin posterior ingreso": 135,
+        "Fallecido 24 horas": 0,
+        "Ingreso inferior o igual a 24 horas": 132,
+        "Ingreso superior a 24 horas": 20,
+        "Sin asistencia sanitaria": 131
+      },
+      "severity_shares_percent": {
+        "Asistencia sanitaria ambulatoria con posterioridad": 4.9939,
+        "Asistencia sanitaria inmediata en centro de salud o mutua": 11.084,
+        "Asistencia sanitaria sólo en el lugar del accidente": 33.0085,
+        "Atención en urgencias sin posterior ingreso": 16.4434,
+        "Fallecido 24 horas": 0.0,
+        "Ingreso inferior o igual a 24 horas": 16.078,
+        "Ingreso superior a 24 horas": 2.4361,
+        "Sin asistencia sanitaria": 15.9562
+      }
+    },
+    "B": {
+      "label": "People in bicycle-involved accidents (B)",
+      "person_records": 1527,
+      "missing_severity": 281,
+      "missing_severity_percent": 18.4021,
+      "severity_recorded_denominator": 1246,
+      "severity_counts": {
+        "Asistencia sanitaria ambulatoria con posterioridad": 42,
+        "Asistencia sanitaria inmediata en centro de salud o mutua": 93,
+        "Asistencia sanitaria sólo en el lugar del accidente": 292,
+        "Atención en urgencias sin posterior ingreso": 138,
+        "Fallecido 24 horas": 0,
+        "Ingreso inferior o igual a 24 horas": 137,
+        "Ingreso superior a 24 horas": 24,
+        "Sin asistencia sanitaria": 520
+      },
+      "severity_shares_percent": {
+        "Asistencia sanitaria ambulatoria con posterioridad": 3.3708,
+        "Asistencia sanitaria inmediata en centro de salud o mutua": 7.4639,
+        "Asistencia sanitaria sólo en el lugar del accidente": 23.435,
+        "Atención en urgencias sin posterior ingreso": 11.0754,
+        "Fallecido 24 horas": 0.0,
+        "Ingreso inferior o igual a 24 horas": 10.9952,
+        "Ingreso superior a 24 horas": 1.9262,
+        "Sin asistencia sanitaria": 41.7335
+      }
+    },
+    "C": {
+      "label": "People in other accidents (C)",
+      "person_records": 31795,
+      "missing_severity": 14397,
+      "missing_severity_percent": 45.2807,
+      "severity_recorded_denominator": 17398,
+      "severity_counts": {
+        "Asistencia sanitaria ambulatoria con posterioridad": 281,
+        "Asistencia sanitaria inmediata en centro de salud o mutua": 586,
+        "Asistencia sanitaria sólo en el lugar del accidente": 3290,
+        "Atención en urgencias sin posterior ingreso": 778,
+        "Fallecido 24 horas": 12,
+        "Ingreso inferior o igual a 24 horas": 1065,
+        "Ingreso superior a 24 horas": 317,
+        "Sin asistencia sanitaria": 11069
+      },
+      "severity_shares_percent": {
+        "Asistencia sanitaria ambulatoria con posterioridad": 1.6151,
+        "Asistencia sanitaria inmediata en centro de salud o mutua": 3.3682,
+        "Asistencia sanitaria sólo en el lugar del accidente": 18.9102,
+        "Atención en urgencias sin posterior ingreso": 4.4718,
+        "Fallecido 24 horas": 0.069,
+        "Ingreso inferior o igual a 24 horas": 6.1214,
+        "Ingreso superior a 24 horas": 1.822,
+        "Sin asistencia sanitaria": 63.6223
+      }
+    }
+  },
+  "chart_method": "Grouped horizontal bars compare within-group percentages among records with severity recorded. Counts and valid denominators are available in hover text; category labels are alphabetically ordered to avoid implying an unverified severity ranking.",
+  "artifacts": {
+    "A_vs_C": "reports/rq003_severity_a_vs_c.html",
+    "B_vs_C": "reports/rq003_severity_b_vs_c.html",
+    "details_csv": "reports/rq003_severity_distributions.csv"
+  }
+}

@@ -1,0 +1,87 @@
+﻿unit,variable,group,group_label,denominator,missing_count,missing_percent,explicit_unknown_count,explicit_unknown_percent,category,count,share_percent
+accident report,estado_meteorológico,B,Bicycle-involved accidents (B),860,35,4.0698,2,0.2326,(Missing),35,4.0698
+accident report,estado_meteorológico,B,Bicycle-involved accidents (B),860,35,4.0698,2,0.2326,Despejado,694,80.6977
+accident report,estado_meteorológico,B,Bicycle-involved accidents (B),860,35,4.0698,2,0.2326,Granizando,0,0.0000
+accident report,estado_meteorológico,B,Bicycle-involved accidents (B),860,35,4.0698,2,0.2326,Lluvia débil,60,6.9767
+accident report,estado_meteorológico,B,Bicycle-involved accidents (B),860,35,4.0698,2,0.2326,LLuvia intensa,22,2.5581
+accident report,estado_meteorológico,B,Bicycle-involved accidents (B),860,35,4.0698,2,0.2326,Nevando,0,0.0000
+accident report,estado_meteorológico,B,Bicycle-involved accidents (B),860,35,4.0698,2,0.2326,Nublado,47,5.4651
+accident report,estado_meteorológico,B,Bicycle-involved accidents (B),860,35,4.0698,2,0.2326,Se desconoce,2,0.2326
+accident report,estado_meteorológico,C,Other accidents (C),13528,1776,13.1283,116,0.8575,(Missing),1776,13.1283
+accident report,estado_meteorológico,C,Other accidents (C),13528,1776,13.1283,116,0.8575,Despejado,9499,70.2173
+accident report,estado_meteorológico,C,Other accidents (C),13528,1776,13.1283,116,0.8575,Granizando,4,0.0296
+accident report,estado_meteorológico,C,Other accidents (C),13528,1776,13.1283,116,0.8575,Lluvia débil,968,7.1555
+accident report,estado_meteorológico,C,Other accidents (C),13528,1776,13.1283,116,0.8575,LLuvia intensa,219,1.6189
+accident report,estado_meteorológico,C,Other accidents (C),13528,1776,13.1283,116,0.8575,Nevando,13,0.0961
+accident report,estado_meteorológico,C,Other accidents (C),13528,1776,13.1283,116,0.8575,Nublado,933,6.8968
+accident report,estado_meteorológico,C,Other accidents (C),13528,1776,13.1283,116,0.8575,Se desconoce,116,0.8575
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,(Missing),0,0.0000
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Alcance,125,14.5349
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Atropello a animal,7,0.8140
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Atropello a persona,56,6.5116
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Caída,315,36.6279
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Choque contra obstáculo fijo,22,2.5581
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Colisión frontal,31,3.6047
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Colisión fronto-lateral,186,21.6279
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Colisión lateral,84,9.7674
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Colisión múltiple,3,0.3488
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Despeñamiento,0,0.0000
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Otro,31,3.6047
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Solo salida de la vía,0,0.0000
+accident report,tipo_accidente,B,Bicycle-involved accidents (B),860,0,0.0000,0,0.0000,Vuelco,0,0.0000
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,(Missing),2,0.0148
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Alcance,2751,20.3356
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Atropello a animal,43,0.3179
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Atropello a persona,817,6.0393
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Caída,915,6.7637
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Choque contra obstáculo fijo,1942,14.3554
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Colisión frontal,285,2.1067
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Colisión fronto-lateral,3215,23.7655
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Colisión lateral,2170,16.0408
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Colisión múltiple,385,2.8459
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Despeñamiento,2,0.0148
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Otro,808,5.9728
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Solo salida de la vía,126,0.9314
+accident report,tipo_accidente,C,Other accidents (C),13528,2,0.0148,0,0.0000,Vuelco,67,0.4953
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,Menor de 5 años,6,0.6257
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 6 a 9 años,3,0.3128
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 10 a 14 años,29,3.0240
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 15 a 17 años,45,4.6924
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 18 a 20 años,76,7.9249
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 21 a 24 años,121,12.6173
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 25 a 29 años,142,14.8071
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 30 a 34 años,126,13.1387
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 35 a 39 años,72,7.5078
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 40 a 44 años,72,7.5078
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 45 a 49 años,49,5.1095
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 50 a 54 años,57,5.9437
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 55 a 59 años,44,4.5881
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 60 a 64 años,40,4.1710
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 65 a 69 años,28,2.9197
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,De 70 a 74 años,9,0.9385
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,Más de 74 años,20,2.0855
+person record,rango_edad,A,Cyclists (A),959,0,0.0000,20,2.0855,Desconocido,20,2.0855
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,Menor de 5 años,276,0.8681
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 6 a 9 años,190,0.5976
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 10 a 14 años,291,0.9152
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 15 a 17 años,255,0.8020
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 18 a 20 años,913,2.8715
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 21 a 24 años,2015,6.3375
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 25 a 29 años,3023,9.5078
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 30 a 34 años,3056,9.6116
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 35 a 39 años,2814,8.8504
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 40 a 44 años,2892,9.0958
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 45 a 49 años,3162,9.9450
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 50 a 54 años,3052,9.5990
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 55 a 59 años,2321,7.2999
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 60 a 64 años,1652,5.1958
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 65 a 69 años,854,2.6860
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,De 70 a 74 años,506,1.5914
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,Más de 74 años,812,2.5539
+person record,rango_edad,C,People in other accidents (C),31795,0,0.0000,3711,11.6716,Desconocido,3711,11.6716
+person record,sexo,A,Cyclists (A),959,0,0.0000,20,2.0855,Hombre,731,76.2252
+person record,sexo,A,Cyclists (A),959,0,0.0000,20,2.0855,Mujer,208,21.6893
+person record,sexo,A,Cyclists (A),959,0,0.0000,20,2.0855,Desconocido,20,2.0855
+person record,sexo,C,People in other accidents (C),31795,0,0.0000,3656,11.4987,Hombre,18877,59.3710
+person record,sexo,C,People in other accidents (C),31795,0,0.0000,3656,11.4987,Mujer,9262,29.1304
+person record,sexo,C,People in other accidents (C),31795,0,0.0000,3656,11.4987,Desconocido,3656,11.4987

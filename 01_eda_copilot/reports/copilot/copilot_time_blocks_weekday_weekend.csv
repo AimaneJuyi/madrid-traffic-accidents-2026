@@ -1,0 +1,17 @@
+group,time_block,day_type,count,within_group_share_pct,group_n
+B,Night,Weekday,34,3.95,860
+B,Night,Weekend,41,4.77,860
+B,Morning,Weekday,110,12.79,860
+B,Morning,Weekend,62,7.21,860
+B,Afternoon,Weekday,216,25.12,860
+B,Afternoon,Weekend,77,8.95,860
+B,Evening,Weekday,242,28.14,860
+B,Evening,Weekend,78,9.07,860
+C,Night,Weekday,607,4.49,13528
+C,Night,Weekend,542,4.01,13528
+C,Morning,Weekday,2793,20.65,13528
+C,Morning,Weekend,618,4.57,13528
+C,Afternoon,Weekday,3931,29.06,13528
+C,Afternoon,Weekend,1027,7.59,13528
+C,Evening,Weekday,3044,22.5,13528
+C,Evening,Weekend,966,7.14,13528

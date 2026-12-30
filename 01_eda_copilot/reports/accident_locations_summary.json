@@ -1,0 +1,160 @@
+{
+  "unit": "one distinct accident report, num_expediente",
+  "input": {
+    "path": "processed\\traffic_accidents_working.csv",
+    "sha256": "a8f1ed4a5c372303041a7c96f3d1cf01058ef5f458792742e893ddebcc36924b",
+    "person_records_in_working_dataset": 33322,
+    "distinct_accident_reports": 14388
+  },
+  "group_definitions": {
+    "B": "Distinct reports whose num_expediente appears in the bicycle file.",
+    "C": "Distinct general-file reports not in the bicycle file."
+  },
+  "coordinate_handling": {
+    "missing_definition": "A report is missing coordinates if either UTM coordinate is null.",
+    "zero_zero_definition": "A report has invalid placeholder coordinates only when both UTM coordinates equal zero.",
+    "person_row_quality_counts": {
+      "missing_coordinate_rows": 8,
+      "zero_zero_coordinate_rows": 5
+    },
+    "report_level_groups": {
+      "B": {
+        "label": "Bicycle-involved accidents (B)",
+        "reports_total": 860,
+        "reports_missing_coordinates": 0,
+        "reports_zero_zero_coordinates": 0,
+        "reports_plotted": 860,
+        "exclusion_counts_are_report_level": true,
+        "utm_bounds_of_plotted_reports": {
+          "coordenada_x_utm": {
+            "min": 431477.62,
+            "max": 452461.44
+          },
+          "coordenada_y_utm": {
+            "min": 4464560.23,
+            "max": 4490351.85
+          }
+        }
+      },
+      "C": {
+        "label": "Other accidents (C)",
+        "reports_total": 13528,
+        "reports_missing_coordinates": 5,
+        "reports_zero_zero_coordinates": 2,
+        "reports_plotted": 13521,
+        "exclusion_counts_are_report_level": true,
+        "utm_bounds_of_plotted_reports": {
+          "coordenada_x_utm": {
+            "min": 429068.74,
+            "max": 455641.06
+          },
+          "coordenada_y_utm": {
+            "min": 4464184.72,
+            "max": 4489115.91
+          }
+        }
+      }
+    },
+    "source_coordinates_were_not_modified": true
+  },
+  "visualization": {
+    "point_map": {
+      "method": "Two side-by-side ScatterGL point maps with common UTM extents and equal axis scales.",
+      "rationale": "Separate panels keep the lower-count bicycle reports visible while a shared spatial scale permits direct comparison. The map uses source UTM coordinates directly and no external basemap.",
+      "artifact": "reports/accident_locations_bicycle_vs_other.html",
+      "caption": "Eight person rows with missing coordinates correspond to five C reports; five person rows at (0,0) correspond to two C reports. Those seven reports are excluded; no B reports are excluded."
+    },
+    "normalized_density_map": {
+      "method": "Fixed 1,000 m by 1,000 m grid; cell value is cell report count divided by that group's mapped-report denominator, expressed as percent.",
+      "grid_size_meters": 1000,
+      "x_edges_m": [
+        429000.0,
+        430000.0,
+        431000.0,
+        432000.0,
+        433000.0,
+        434000.0,
+        435000.0,
+        436000.0,
+        437000.0,
+        438000.0,
+        439000.0,
+        440000.0,
+        441000.0,
+        442000.0,
+        443000.0,
+        444000.0,
+        445000.0,
+        446000.0,
+        447000.0,
+        448000.0,
+        449000.0,
+        450000.0,
+        451000.0,
+        452000.0,
+        453000.0,
+        454000.0,
+        455000.0,
+        456000.0
+      ],
+      "y_edges_m": [
+        4464000.0,
+        4465000.0,
+        4466000.0,
+        4467000.0,
+        4468000.0,
+        4469000.0,
+        4470000.0,
+        4471000.0,
+        4472000.0,
+        4473000.0,
+        4474000.0,
+        4475000.0,
+        4476000.0,
+        4477000.0,
+        4478000.0,
+        4479000.0,
+        4480000.0,
+        4481000.0,
+        4482000.0,
+        4483000.0,
+        4484000.0,
+        4485000.0,
+        4486000.0,
+        4487000.0,
+        4488000.0,
+        4489000.0,
+        4490000.0,
+        4491000.0
+      ],
+      "shared_color_scale_percent": {
+        "min": 0.0,
+        "max": 2.3255813953488373
+      },
+      "groups": {
+        "B": {
+          "mapped_report_denominator": 860,
+          "reports_assigned_to_cells": 860,
+          "nonempty_grid_cells": 215,
+          "max_cell_reports": 20,
+          "max_cell_share_percent": 2.3255813953488373
+        },
+        "C": {
+          "mapped_report_denominator": 13521,
+          "reports_assigned_to_cells": 13521,
+          "nonempty_grid_cells": 338,
+          "max_cell_reports": 216,
+          "max_cell_share_percent": 1.5975149767029067
+        }
+      },
+      "artifact": "reports/accident_locations_1km_density_bicycle_vs_other.html",
+      "caption": "Both panels use the same color scale. Five C reports with missing coordinates (8 person rows) and 2 C reports at (0,0) (5 person rows) are excluded; no B reports are excluded."
+    }
+  },
+  "limitations": [
+    "UTM zone and datum are not documented in the available project context, so no conversion to latitude/longitude or basemap was attempted.",
+    "Point overlap may conceal reports at identical or near-identical coordinates; marker transparency helps but does not eliminate overplotting.",
+    "The records cover police-reported accidents in the available partial 2026 dataset.",
+    "These are accident locations, not exposure-adjusted risk rates or evidence of causality."
+  ]
+}

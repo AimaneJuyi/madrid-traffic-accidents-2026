@@ -1,0 +1,54 @@
+﻿variable,group,group_label,category,count,within_group_share_pct,denominator_type,denominator
+tipo_persona,A,Cyclists (A),Conductor,887,92.49,all group person records,959
+tipo_persona,A,Cyclists (A),Peatón,68,7.09,all group person records,959
+tipo_persona,A,Cyclists (A),Other/rare,4,0.42,all group person records,959
+tipo_persona,B_minus_A,Other participants in bicycle-involved accidents (B−A),Conductor,496,87.32,all group person records,568
+tipo_persona,B_minus_A,Other participants in bicycle-involved accidents (B−A),Pasajero,69,12.15,all group person records,568
+tipo_persona,B_minus_A,Other participants in bicycle-involved accidents (B−A),Other/rare,3,0.53,all group person records,568
+rango_edad,A,Cyclists (A),De 25 a 29 años,142,14.81,all group person records,959
+rango_edad,A,Cyclists (A),De 30 a 34 años,126,13.14,all group person records,959
+rango_edad,A,Cyclists (A),De 21 a 24 años,121,12.62,all group person records,959
+rango_edad,A,Cyclists (A),De 18 a 20 años,76,7.92,all group person records,959
+rango_edad,A,Cyclists (A),De 40 a 44 años,72,7.51,all group person records,959
+rango_edad,A,Cyclists (A),De 35 a 39 años,72,7.51,all group person records,959
+rango_edad,A,Cyclists (A),De 50 a 54 años,57,5.94,all group person records,959
+rango_edad,A,Cyclists (A),De 45 a 49 años,49,5.11,all group person records,959
+rango_edad,A,Cyclists (A),De 15 a 17 años,45,4.69,all group person records,959
+rango_edad,A,Cyclists (A),De 55 a 59 años,44,4.59,all group person records,959
+rango_edad,A,Cyclists (A),De 60 a 64 años,40,4.17,all group person records,959
+rango_edad,A,Cyclists (A),De 10 a 14 años,29,3.02,all group person records,959
+rango_edad,A,Cyclists (A),De 65 a 69 años,28,2.92,all group person records,959
+rango_edad,A,Cyclists (A),Más de 74 años,20,2.09,all group person records,959
+rango_edad,A,Cyclists (A),Desconocido,20,2.09,all group person records,959
+rango_edad,A,Cyclists (A),Other/rare,18,1.88,all group person records,959
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 40 a 44 años,66,11.62,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 50 a 54 años,61,10.74,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),Desconocido,58,10.21,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 45 a 49 años,56,9.86,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 35 a 39 años,56,9.86,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 55 a 59 años,49,8.63,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 25 a 29 años,40,7.04,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 60 a 64 años,35,6.16,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 30 a 34 años,34,5.99,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 21 a 24 años,30,5.28,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 65 a 69 años,27,4.75,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),Más de 74 años,18,3.17,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 70 a 74 años,16,2.82,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),De 18 a 20 años,11,1.94,all group person records,568
+rango_edad,B_minus_A,Other participants in bicycle-involved accidents (B−A),Other/rare,11,1.94,all group person records,568
+sexo,A,Cyclists (A),Hombre,731,76.23,all group person records,959
+sexo,A,Cyclists (A),Mujer,208,21.69,all group person records,959
+sexo,A,Cyclists (A),Desconocido,20,2.09,all group person records,959
+sexo,B_minus_A,Other participants in bicycle-involved accidents (B−A),Hombre,366,64.44,all group person records,568
+sexo,B_minus_A,Other participants in bicycle-involved accidents (B−A),Mujer,146,25.70,all group person records,568
+sexo,B_minus_A,Other participants in bicycle-involved accidents (B−A),Desconocido,56,9.86,all group person records,568
+lesividad,A,Cyclists (A),Asistencia sanitaria sólo en el lugar del accidente,271,33.01,group person records with recorded severity,821
+lesividad,A,Cyclists (A),Atención en urgencias sin posterior ingreso,135,16.44,group person records with recorded severity,821
+lesividad,A,Cyclists (A),Ingreso inferior o igual a 24 horas,132,16.08,group person records with recorded severity,821
+lesividad,A,Cyclists (A),Sin asistencia sanitaria,131,15.96,group person records with recorded severity,821
+lesividad,A,Cyclists (A),Asistencia sanitaria inmediata en centro de salud o mutua,91,11.08,group person records with recorded severity,821
+lesividad,A,Cyclists (A),Asistencia sanitaria ambulatoria con posterioridad,41,4.99,group person records with recorded severity,821
+lesividad,A,Cyclists (A),Ingreso superior a 24 horas,20,2.44,group person records with recorded severity,821
+lesividad,B_minus_A,Other participants in bicycle-involved accidents (B−A),Sin asistencia sanitaria,389,91.53,group person records with recorded severity,425
+lesividad,B_minus_A,Other participants in bicycle-involved accidents (B−A),Asistencia sanitaria sólo en el lugar del accidente,21,4.94,group person records with recorded severity,425
+lesividad,B_minus_A,Other participants in bicycle-involved accidents (B−A),Other/rare,15,3.53,group person records with recorded severity,425

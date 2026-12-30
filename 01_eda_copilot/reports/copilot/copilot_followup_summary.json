@@ -1,0 +1,998 @@
+{
+  "dataset": "processed\\traffic_accidents_working.csv",
+  "groups": {
+    "A": {
+      "group": "A",
+      "n_total": 959,
+      "severity_missing": 138,
+      "severity_missing_pct": 14.39,
+      "severity_valid": 821,
+      "severity_valid_pct": 85.61
+    },
+    "C": {
+      "group": "C",
+      "n_total": 31795,
+      "severity_missing": 14397,
+      "severity_missing_pct": 45.28,
+      "severity_valid": 17398,
+      "severity_valid_pct": 54.72
+    }
+  },
+  "severity_contexts": {
+    "tipo_accidente": {
+      "A": {
+        "context_var": "tipo_accidente",
+        "group": "A",
+        "context_order": [
+          "Caída",
+          "Colisión fronto-lateral",
+          "Atropello a persona",
+          "Alcance",
+          "Colisión lateral",
+          "Colisión frontal",
+          "Otro",
+          "Choque contra obstáculo fijo",
+          "Other/rare"
+        ],
+        "severity_order": [
+          "Sin asistencia sanitaria",
+          "Asistencia sanitaria sólo en el lugar del accidente",
+          "Asistencia sanitaria inmediata en centro de salud o mutua",
+          "Asistencia sanitaria ambulatoria con posterioridad",
+          "Atención en urgencias sin posterior ingreso",
+          "Ingreso inferior o igual a 24 horas",
+          "Ingreso superior a 24 horas",
+          "Fallecido 24 horas"
+        ],
+        "share_table": {
+          "Sin asistencia sanitaria": {
+            "Caída": 4.33,
+            "Colisión fronto-lateral": 9.7,
+            "Atropello a persona": 42.16,
+            "Alcance": 20.21,
+            "Colisión lateral": 25.71,
+            "Colisión frontal": 32.43,
+            "Otro": 18.52,
+            "Choque contra obstáculo fijo": 11.76,
+            "Other/rare": 33.33
+          },
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "Caída": 27.33,
+            "Colisión fronto-lateral": 44.85,
+            "Atropello a persona": 22.55,
+            "Alcance": 36.17,
+            "Colisión lateral": 42.86,
+            "Colisión frontal": 29.73,
+            "Otro": 37.04,
+            "Choque contra obstáculo fijo": 35.29,
+            "Other/rare": 11.11
+          },
+          "Asistencia sanitaria inmediata en centro de salud o mutua": {
+            "Caída": 14.67,
+            "Colisión fronto-lateral": 9.09,
+            "Atropello a persona": 5.88,
+            "Alcance": 13.83,
+            "Colisión lateral": 4.29,
+            "Colisión frontal": 13.51,
+            "Otro": 7.41,
+            "Choque contra obstáculo fijo": 5.88,
+            "Other/rare": 22.22
+          },
+          "Asistencia sanitaria ambulatoria con posterioridad": {
+            "Caída": 6.33,
+            "Colisión fronto-lateral": 5.45,
+            "Atropello a persona": 4.9,
+            "Alcance": 0.0,
+            "Colisión lateral": 5.71,
+            "Colisión frontal": 2.7,
+            "Otro": 3.7,
+            "Choque contra obstáculo fijo": 5.88,
+            "Other/rare": 11.11
+          },
+          "Atención en urgencias sin posterior ingreso": {
+            "Caída": 24.33,
+            "Colisión fronto-lateral": 12.12,
+            "Atropello a persona": 9.8,
+            "Alcance": 15.96,
+            "Colisión lateral": 5.71,
+            "Colisión frontal": 5.41,
+            "Otro": 22.22,
+            "Choque contra obstáculo fijo": 17.65,
+            "Other/rare": 22.22
+          },
+          "Ingreso inferior o igual a 24 horas": {
+            "Caída": 22.67,
+            "Colisión fronto-lateral": 12.12,
+            "Atropello a persona": 11.76,
+            "Alcance": 11.7,
+            "Colisión lateral": 14.29,
+            "Colisión frontal": 10.81,
+            "Otro": 11.11,
+            "Choque contra obstáculo fijo": 23.53,
+            "Other/rare": 0.0
+          },
+          "Ingreso superior a 24 horas": {
+            "Caída": 0.33,
+            "Colisión fronto-lateral": 6.67,
+            "Atropello a persona": 2.94,
+            "Alcance": 2.13,
+            "Colisión lateral": 1.43,
+            "Colisión frontal": 5.41,
+            "Otro": 0.0,
+            "Choque contra obstáculo fijo": 0.0,
+            "Other/rare": 0.0
+          },
+          "Fallecido 24 horas": {
+            "Caída": 0.0,
+            "Colisión fronto-lateral": 0.0,
+            "Atropello a persona": 0.0,
+            "Alcance": 0.0,
+            "Colisión lateral": 0.0,
+            "Colisión frontal": 0.0,
+            "Otro": 0.0,
+            "Choque contra obstáculo fijo": 0.0,
+            "Other/rare": 0.0
+          }
+        },
+        "counts_table": {
+          "Sin asistencia sanitaria": {
+            "Caída": 13,
+            "Colisión fronto-lateral": 16,
+            "Atropello a persona": 43,
+            "Alcance": 19,
+            "Colisión lateral": 18,
+            "Colisión frontal": 12,
+            "Otro": 5,
+            "Choque contra obstáculo fijo": 2,
+            "Other/rare": 3
+          },
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "Caída": 82,
+            "Colisión fronto-lateral": 74,
+            "Atropello a persona": 23,
+            "Alcance": 34,
+            "Colisión lateral": 30,
+            "Colisión frontal": 11,
+            "Otro": 10,
+            "Choque contra obstáculo fijo": 6,
+            "Other/rare": 1
+          },
+          "Asistencia sanitaria inmediata en centro de salud o mutua": {
+            "Caída": 44,
+            "Colisión fronto-lateral": 15,
+            "Atropello a persona": 6,
+            "Alcance": 13,
+            "Colisión lateral": 3,
+            "Colisión frontal": 5,
+            "Otro": 2,
+            "Choque contra obstáculo fijo": 1,
+            "Other/rare": 2
+          },
+          "Asistencia sanitaria ambulatoria con posterioridad": {
+            "Caída": 19,
+            "Colisión fronto-lateral": 9,
+            "Atropello a persona": 5,
+            "Alcance": 0,
+            "Colisión lateral": 4,
+            "Colisión frontal": 1,
+            "Otro": 1,
+            "Choque contra obstáculo fijo": 1,
+            "Other/rare": 1
+          },
+          "Atención en urgencias sin posterior ingreso": {
+            "Caída": 73,
+            "Colisión fronto-lateral": 20,
+            "Atropello a persona": 10,
+            "Alcance": 15,
+            "Colisión lateral": 4,
+            "Colisión frontal": 2,
+            "Otro": 6,
+            "Choque contra obstáculo fijo": 3,
+            "Other/rare": 2
+          },
+          "Ingreso inferior o igual a 24 horas": {
+            "Caída": 68,
+            "Colisión fronto-lateral": 20,
+            "Atropello a persona": 12,
+            "Alcance": 11,
+            "Colisión lateral": 10,
+            "Colisión frontal": 4,
+            "Otro": 3,
+            "Choque contra obstáculo fijo": 4,
+            "Other/rare": 0
+          },
+          "Ingreso superior a 24 horas": {
+            "Caída": 1,
+            "Colisión fronto-lateral": 11,
+            "Atropello a persona": 3,
+            "Alcance": 2,
+            "Colisión lateral": 1,
+            "Colisión frontal": 2,
+            "Otro": 0,
+            "Choque contra obstáculo fijo": 0,
+            "Other/rare": 0
+          },
+          "Fallecido 24 horas": {
+            "Caída": 0,
+            "Colisión fronto-lateral": 0,
+            "Atropello a persona": 0,
+            "Alcance": 0,
+            "Colisión lateral": 0,
+            "Colisión frontal": 0,
+            "Otro": 0,
+            "Choque contra obstáculo fijo": 0,
+            "Other/rare": 0
+          }
+        },
+        "missing_severity": 138,
+        "summary": {
+          "group": "A",
+          "n_total": 959,
+          "severity_missing": 138,
+          "severity_missing_pct": 14.39,
+          "severity_valid": 821,
+          "severity_valid_pct": 85.61
+        }
+      },
+      "C": {
+        "context_var": "tipo_accidente",
+        "group": "C",
+        "context_order": [
+          "Colisión fronto-lateral",
+          "Alcance",
+          "Colisión lateral",
+          "Atropello a persona",
+          "Caída",
+          "Choque contra obstáculo fijo",
+          "Colisión múltiple",
+          "Otro",
+          "Colisión frontal",
+          "Solo salida de la vía",
+          "Vuelco",
+          "Atropello a animal",
+          "Other/rare"
+        ],
+        "severity_order": [
+          "Sin asistencia sanitaria",
+          "Asistencia sanitaria sólo en el lugar del accidente",
+          "Asistencia sanitaria inmediata en centro de salud o mutua",
+          "Asistencia sanitaria ambulatoria con posterioridad",
+          "Atención en urgencias sin posterior ingreso",
+          "Ingreso inferior o igual a 24 horas",
+          "Ingreso superior a 24 horas",
+          "Fallecido 24 horas"
+        ],
+        "share_table": {
+          "Sin asistencia sanitaria": {
+            "Colisión fronto-lateral": 64.37,
+            "Alcance": 68.16,
+            "Colisión lateral": 76.06,
+            "Atropello a persona": 50.44,
+            "Caída": 28.5,
+            "Choque contra obstáculo fijo": 68.84,
+            "Colisión múltiple": 71.12,
+            "Otro": 78.38,
+            "Colisión frontal": 59.83,
+            "Solo salida de la vía": 49.45,
+            "Vuelco": 25.0,
+            "Atropello a animal": 85.0,
+            "Other/rare": 0.0
+          },
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "Colisión fronto-lateral": 19.94,
+            "Alcance": 19.83,
+            "Colisión lateral": 12.31,
+            "Atropello a persona": 17.81,
+            "Caída": 28.75,
+            "Choque contra obstáculo fijo": 13.85,
+            "Colisión múltiple": 19.62,
+            "Otro": 12.53,
+            "Colisión frontal": 24.28,
+            "Solo salida de la vía": 17.58,
+            "Vuelco": 33.75,
+            "Atropello a animal": 10.0,
+            "Other/rare": 50.0
+          },
+          "Asistencia sanitaria inmediata en centro de salud o mutua": {
+            "Colisión fronto-lateral": 3.21,
+            "Alcance": 2.48,
+            "Colisión lateral": 2.31,
+            "Atropello a persona": 5.23,
+            "Caída": 7.96,
+            "Choque contra obstáculo fijo": 3.25,
+            "Colisión múltiple": 1.75,
+            "Otro": 1.82,
+            "Colisión frontal": 4.62,
+            "Solo salida de la vía": 3.3,
+            "Vuelco": 6.25,
+            "Atropello a animal": 0.0,
+            "Other/rare": 0.0
+          },
+          "Asistencia sanitaria ambulatoria con posterioridad": {
+            "Colisión fronto-lateral": 1.24,
+            "Alcance": 1.76,
+            "Colisión lateral": 0.81,
+            "Atropello a persona": 2.12,
+            "Caída": 3.6,
+            "Choque contra obstáculo fijo": 1.89,
+            "Colisión múltiple": 1.38,
+            "Otro": 0.81,
+            "Colisión frontal": 0.58,
+            "Solo salida de la vía": 4.4,
+            "Vuelco": 5.0,
+            "Atropello a animal": 0.0,
+            "Other/rare": 0.0
+          },
+          "Atención en urgencias sin posterior ingreso": {
+            "Colisión fronto-lateral": 3.37,
+            "Alcance": 3.36,
+            "Colisión lateral": 3.67,
+            "Atropello a persona": 7.52,
+            "Caída": 11.48,
+            "Choque contra obstáculo fijo": 4.62,
+            "Colisión múltiple": 2.88,
+            "Otro": 3.03,
+            "Colisión frontal": 4.34,
+            "Solo salida de la vía": 9.89,
+            "Vuelco": 6.25,
+            "Atropello a animal": 5.0,
+            "Other/rare": 0.0
+          },
+          "Ingreso inferior o igual a 24 horas": {
+            "Colisión fronto-lateral": 5.64,
+            "Alcance": 3.93,
+            "Colisión lateral": 4.21,
+            "Atropello a persona": 10.11,
+            "Caída": 16.85,
+            "Choque contra obstáculo fijo": 6.19,
+            "Colisión múltiple": 2.62,
+            "Otro": 3.23,
+            "Colisión frontal": 4.34,
+            "Solo salida de la vía": 10.99,
+            "Vuelco": 22.5,
+            "Atropello a animal": 0.0,
+            "Other/rare": 0.0
+          },
+          "Ingreso superior a 24 horas": {
+            "Colisión fronto-lateral": 2.21,
+            "Alcance": 0.47,
+            "Colisión lateral": 0.63,
+            "Atropello a persona": 6.35,
+            "Caída": 2.77,
+            "Choque contra obstáculo fijo": 1.15,
+            "Colisión múltiple": 0.62,
+            "Otro": 0.2,
+            "Colisión frontal": 2.02,
+            "Solo salida de la vía": 3.3,
+            "Vuelco": 1.25,
+            "Atropello a animal": 0.0,
+            "Other/rare": 50.0
+          },
+          "Fallecido 24 horas": {
+            "Colisión fronto-lateral": 0.02,
+            "Alcance": 0.0,
+            "Colisión lateral": 0.0,
+            "Atropello a persona": 0.41,
+            "Caída": 0.08,
+            "Choque contra obstáculo fijo": 0.21,
+            "Colisión múltiple": 0.0,
+            "Otro": 0.0,
+            "Colisión frontal": 0.0,
+            "Solo salida de la vía": 1.1,
+            "Vuelco": 0.0,
+            "Atropello a animal": 0.0,
+            "Other/rare": 0.0
+          }
+        },
+        "counts_table": {
+          "Sin asistencia sanitaria": {
+            "Colisión fronto-lateral": 3267,
+            "Alcance": 3021,
+            "Colisión lateral": 1681,
+            "Atropello a persona": 858,
+            "Caída": 340,
+            "Choque contra obstáculo fijo": 656,
+            "Colisión múltiple": 569,
+            "Otro": 388,
+            "Colisión frontal": 207,
+            "Solo salida de la vía": 45,
+            "Vuelco": 20,
+            "Atropello a animal": 17,
+            "Other/rare": 0
+          },
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "Colisión fronto-lateral": 1012,
+            "Alcance": 879,
+            "Colisión lateral": 272,
+            "Atropello a persona": 303,
+            "Caída": 343,
+            "Choque contra obstáculo fijo": 132,
+            "Colisión múltiple": 157,
+            "Otro": 62,
+            "Colisión frontal": 84,
+            "Solo salida de la vía": 16,
+            "Vuelco": 27,
+            "Atropello a animal": 2,
+            "Other/rare": 1
+          },
+          "Asistencia sanitaria inmediata en centro de salud o mutua": {
+            "Colisión fronto-lateral": 163,
+            "Alcance": 110,
+            "Colisión lateral": 51,
+            "Atropello a persona": 89,
+            "Caída": 95,
+            "Choque contra obstáculo fijo": 31,
+            "Colisión múltiple": 14,
+            "Otro": 9,
+            "Colisión frontal": 16,
+            "Solo salida de la vía": 3,
+            "Vuelco": 5,
+            "Atropello a animal": 0,
+            "Other/rare": 0
+          },
+          "Asistencia sanitaria ambulatoria con posterioridad": {
+            "Colisión fronto-lateral": 63,
+            "Alcance": 78,
+            "Colisión lateral": 18,
+            "Atropello a persona": 36,
+            "Caída": 43,
+            "Choque contra obstáculo fijo": 18,
+            "Colisión múltiple": 11,
+            "Otro": 4,
+            "Colisión frontal": 2,
+            "Solo salida de la vía": 4,
+            "Vuelco": 4,
+            "Atropello a animal": 0,
+            "Other/rare": 0
+          },
+          "Atención en urgencias sin posterior ingreso": {
+            "Colisión fronto-lateral": 171,
+            "Alcance": 149,
+            "Colisión lateral": 81,
+            "Atropello a persona": 128,
+            "Caída": 137,
+            "Choque contra obstáculo fijo": 44,
+            "Colisión múltiple": 23,
+            "Otro": 15,
+            "Colisión frontal": 15,
+            "Solo salida de la vía": 9,
+            "Vuelco": 5,
+            "Atropello a animal": 1,
+            "Other/rare": 0
+          },
+          "Ingreso inferior o igual a 24 horas": {
+            "Colisión fronto-lateral": 286,
+            "Alcance": 174,
+            "Colisión lateral": 93,
+            "Atropello a persona": 172,
+            "Caída": 201,
+            "Choque contra obstáculo fijo": 59,
+            "Colisión múltiple": 21,
+            "Otro": 16,
+            "Colisión frontal": 15,
+            "Solo salida de la vía": 10,
+            "Vuelco": 18,
+            "Atropello a animal": 0,
+            "Other/rare": 0
+          },
+          "Ingreso superior a 24 horas": {
+            "Colisión fronto-lateral": 112,
+            "Alcance": 21,
+            "Colisión lateral": 14,
+            "Atropello a persona": 108,
+            "Caída": 33,
+            "Choque contra obstáculo fijo": 11,
+            "Colisión múltiple": 5,
+            "Otro": 1,
+            "Colisión frontal": 7,
+            "Solo salida de la vía": 3,
+            "Vuelco": 1,
+            "Atropello a animal": 0,
+            "Other/rare": 1
+          },
+          "Fallecido 24 horas": {
+            "Colisión fronto-lateral": 1,
+            "Alcance": 0,
+            "Colisión lateral": 0,
+            "Atropello a persona": 7,
+            "Caída": 1,
+            "Choque contra obstáculo fijo": 2,
+            "Colisión múltiple": 0,
+            "Otro": 0,
+            "Colisión frontal": 0,
+            "Solo salida de la vía": 1,
+            "Vuelco": 0,
+            "Atropello a animal": 0,
+            "Other/rare": 0
+          }
+        },
+        "missing_severity": 14397,
+        "summary": {
+          "group": "C",
+          "n_total": 31795,
+          "severity_missing": 14397,
+          "severity_missing_pct": 45.28,
+          "severity_valid": 17398,
+          "severity_valid_pct": 54.72
+        }
+      }
+    },
+    "estado_meteorologico": {
+      "A": {
+        "context_var": "estado_meteorologico",
+        "group": "A",
+        "context_order": [
+          "Despejado",
+          "Lluvia débil",
+          "Nublado",
+          "LLuvia intensa",
+          "Other/rare"
+        ],
+        "severity_order": [
+          "Sin asistencia sanitaria",
+          "Asistencia sanitaria sólo en el lugar del accidente",
+          "Asistencia sanitaria inmediata en centro de salud o mutua",
+          "Asistencia sanitaria ambulatoria con posterioridad",
+          "Atención en urgencias sin posterior ingreso",
+          "Ingreso inferior o igual a 24 horas",
+          "Ingreso superior a 24 horas",
+          "Fallecido 24 horas"
+        ],
+        "share_table": {
+          "Sin asistencia sanitaria": {
+            "Despejado": 15.35,
+            "Lluvia débil": 11.86,
+            "Nublado": 15.22,
+            "LLuvia intensa": 17.39,
+            "Other/rare": 88.89
+          },
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "Despejado": 32.6,
+            "Lluvia débil": 37.29,
+            "Nublado": 43.48,
+            "LLuvia intensa": 26.09,
+            "Other/rare": 0.0
+          },
+          "Asistencia sanitaria inmediata en centro de salud o mutua": {
+            "Despejado": 12.13,
+            "Lluvia débil": 6.78,
+            "Nublado": 8.7,
+            "LLuvia intensa": 0.0,
+            "Other/rare": 0.0
+          },
+          "Asistencia sanitaria ambulatoria con posterioridad": {
+            "Despejado": 4.53,
+            "Lluvia débil": 3.39,
+            "Nublado": 10.87,
+            "LLuvia intensa": 13.04,
+            "Other/rare": 0.0
+          },
+          "Atención en urgencias sin posterior ingreso": {
+            "Despejado": 16.67,
+            "Lluvia débil": 20.34,
+            "Nublado": 13.04,
+            "LLuvia intensa": 13.04,
+            "Other/rare": 0.0
+          },
+          "Ingreso inferior o igual a 24 horas": {
+            "Despejado": 16.37,
+            "Lluvia débil": 18.64,
+            "Nublado": 8.7,
+            "LLuvia intensa": 21.74,
+            "Other/rare": 0.0
+          },
+          "Ingreso superior a 24 horas": {
+            "Despejado": 2.34,
+            "Lluvia débil": 1.69,
+            "Nublado": 0.0,
+            "LLuvia intensa": 8.7,
+            "Other/rare": 11.11
+          },
+          "Fallecido 24 horas": {
+            "Despejado": 0.0,
+            "Lluvia débil": 0.0,
+            "Nublado": 0.0,
+            "LLuvia intensa": 0.0,
+            "Other/rare": 0.0
+          }
+        },
+        "counts_table": {
+          "Sin asistencia sanitaria": {
+            "Despejado": 105,
+            "Lluvia débil": 7,
+            "Nublado": 7,
+            "LLuvia intensa": 4,
+            "Other/rare": 8
+          },
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "Despejado": 223,
+            "Lluvia débil": 22,
+            "Nublado": 20,
+            "LLuvia intensa": 6,
+            "Other/rare": 0
+          },
+          "Asistencia sanitaria inmediata en centro de salud o mutua": {
+            "Despejado": 83,
+            "Lluvia débil": 4,
+            "Nublado": 4,
+            "LLuvia intensa": 0,
+            "Other/rare": 0
+          },
+          "Asistencia sanitaria ambulatoria con posterioridad": {
+            "Despejado": 31,
+            "Lluvia débil": 2,
+            "Nublado": 5,
+            "LLuvia intensa": 3,
+            "Other/rare": 0
+          },
+          "Atención en urgencias sin posterior ingreso": {
+            "Despejado": 114,
+            "Lluvia débil": 12,
+            "Nublado": 6,
+            "LLuvia intensa": 3,
+            "Other/rare": 0
+          },
+          "Ingreso inferior o igual a 24 horas": {
+            "Despejado": 112,
+            "Lluvia débil": 11,
+            "Nublado": 4,
+            "LLuvia intensa": 5,
+            "Other/rare": 0
+          },
+          "Ingreso superior a 24 horas": {
+            "Despejado": 16,
+            "Lluvia débil": 1,
+            "Nublado": 0,
+            "LLuvia intensa": 2,
+            "Other/rare": 1
+          },
+          "Fallecido 24 horas": {
+            "Despejado": 0,
+            "Lluvia débil": 0,
+            "Nublado": 0,
+            "LLuvia intensa": 0,
+            "Other/rare": 0
+          }
+        },
+        "missing_severity": 138,
+        "summary": {
+          "group": "A",
+          "n_total": 959,
+          "severity_missing": 138,
+          "severity_missing_pct": 14.39,
+          "severity_valid": 821,
+          "severity_valid_pct": 85.61
+        }
+      },
+      "C": {
+        "context_var": "estado_meteorologico",
+        "group": "C",
+        "context_order": [
+          "Despejado",
+          "Lluvia débil",
+          "Nublado",
+          "Missing",
+          "LLuvia intensa",
+          "Se desconoce",
+          "Nevando",
+          "Other/rare"
+        ],
+        "severity_order": [
+          "Sin asistencia sanitaria",
+          "Asistencia sanitaria sólo en el lugar del accidente",
+          "Asistencia sanitaria inmediata en centro de salud o mutua",
+          "Asistencia sanitaria ambulatoria con posterioridad",
+          "Atención en urgencias sin posterior ingreso",
+          "Ingreso inferior o igual a 24 horas",
+          "Ingreso superior a 24 horas",
+          "Fallecido 24 horas"
+        ],
+        "share_table": {
+          "Sin asistencia sanitaria": {
+            "Despejado": 61.8,
+            "Lluvia débil": 62.92,
+            "Nublado": 62.28,
+            "Missing": 99.75,
+            "LLuvia intensa": 57.82,
+            "Se desconoce": 69.31,
+            "Nevando": 68.18,
+            "Other/rare": 66.67
+          },
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "Despejado": 19.66,
+            "Lluvia débil": 20.48,
+            "Nublado": 20.68,
+            "Missing": 0.13,
+            "LLuvia intensa": 20.11,
+            "Se desconoce": 16.83,
+            "Nevando": 27.27,
+            "Other/rare": 0.0
+          },
+          "Asistencia sanitaria inmediata en centro de salud o mutua": {
+            "Despejado": 3.56,
+            "Lluvia débil": 3.45,
+            "Nublado": 3.65,
+            "Missing": 0.0,
+            "LLuvia intensa": 3.35,
+            "Se desconoce": 0.0,
+            "Nevando": 0.0,
+            "Other/rare": 0.0
+          },
+          "Asistencia sanitaria ambulatoria con posterioridad": {
+            "Despejado": 1.69,
+            "Lluvia débil": 1.84,
+            "Nublado": 0.89,
+            "Missing": 0.0,
+            "LLuvia intensa": 3.63,
+            "Se desconoce": 1.98,
+            "Nevando": 0.0,
+            "Other/rare": 22.22
+          },
+          "Atención en urgencias sin posterior ingreso": {
+            "Despejado": 4.73,
+            "Lluvia débil": 4.77,
+            "Nublado": 4.76,
+            "Missing": 0.0,
+            "LLuvia intensa": 2.79,
+            "Se desconoce": 3.96,
+            "Nevando": 4.55,
+            "Other/rare": 0.0
+          },
+          "Ingreso inferior o igual a 24 horas": {
+            "Despejado": 6.58,
+            "Lluvia débil": 4.85,
+            "Nublado": 5.73,
+            "Missing": 0.0,
+            "LLuvia intensa": 8.66,
+            "Se desconoce": 6.93,
+            "Nevando": 0.0,
+            "Other/rare": 11.11
+          },
+          "Ingreso superior a 24 horas": {
+            "Despejado": 1.9,
+            "Lluvia débil": 1.62,
+            "Nublado": 1.93,
+            "Missing": 0.13,
+            "LLuvia intensa": 3.35,
+            "Se desconoce": 0.99,
+            "Nevando": 0.0,
+            "Other/rare": 0.0
+          },
+          "Fallecido 24 horas": {
+            "Despejado": 0.07,
+            "Lluvia débil": 0.07,
+            "Nublado": 0.07,
+            "Missing": 0.0,
+            "LLuvia intensa": 0.28,
+            "Se desconoce": 0.0,
+            "Nevando": 0.0,
+            "Other/rare": 0.0
+          }
+        },
+        "counts_table": {
+          "Sin asistencia sanitaria": {
+            "Despejado": 8288,
+            "Lluvia débil": 857,
+            "Nublado": 837,
+            "Missing": 789,
+            "LLuvia intensa": 207,
+            "Se desconoce": 70,
+            "Nevando": 15,
+            "Other/rare": 6
+          },
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "Despejado": 2637,
+            "Lluvia débil": 279,
+            "Nublado": 278,
+            "Missing": 1,
+            "LLuvia intensa": 72,
+            "Se desconoce": 17,
+            "Nevando": 6,
+            "Other/rare": 0
+          },
+          "Asistencia sanitaria inmediata en centro de salud o mutua": {
+            "Despejado": 478,
+            "Lluvia débil": 47,
+            "Nublado": 49,
+            "Missing": 0,
+            "LLuvia intensa": 12,
+            "Se desconoce": 0,
+            "Nevando": 0,
+            "Other/rare": 0
+          },
+          "Asistencia sanitaria ambulatoria con posterioridad": {
+            "Despejado": 227,
+            "Lluvia débil": 25,
+            "Nublado": 12,
+            "Missing": 0,
+            "LLuvia intensa": 13,
+            "Se desconoce": 2,
+            "Nevando": 0,
+            "Other/rare": 2
+          },
+          "Atención en urgencias sin posterior ingreso": {
+            "Despejado": 634,
+            "Lluvia débil": 65,
+            "Nublado": 64,
+            "Missing": 0,
+            "LLuvia intensa": 10,
+            "Se desconoce": 4,
+            "Nevando": 1,
+            "Other/rare": 0
+          },
+          "Ingreso inferior o igual a 24 horas": {
+            "Despejado": 883,
+            "Lluvia débil": 66,
+            "Nublado": 77,
+            "Missing": 0,
+            "LLuvia intensa": 31,
+            "Se desconoce": 7,
+            "Nevando": 0,
+            "Other/rare": 1
+          },
+          "Ingreso superior a 24 horas": {
+            "Despejado": 255,
+            "Lluvia débil": 22,
+            "Nublado": 26,
+            "Missing": 1,
+            "LLuvia intensa": 12,
+            "Se desconoce": 1,
+            "Nevando": 0,
+            "Other/rare": 0
+          },
+          "Fallecido 24 horas": {
+            "Despejado": 9,
+            "Lluvia débil": 1,
+            "Nublado": 1,
+            "Missing": 0,
+            "LLuvia intensa": 1,
+            "Se desconoce": 0,
+            "Nevando": 0,
+            "Other/rare": 0
+          }
+        },
+        "missing_severity": 14397,
+        "summary": {
+          "group": "C",
+          "n_total": 31795,
+          "severity_missing": 14397,
+          "severity_missing_pct": 45.28,
+          "severity_valid": 17398,
+          "severity_valid_pct": 54.72
+        }
+      }
+    }
+  },
+  "time_blocks": {
+    "rows": [
+      {
+        "group": "B",
+        "time_block": "Night",
+        "day_type": "Weekday",
+        "count": 34,
+        "within_group_share_pct": 3.95,
+        "group_n": 860
+      },
+      {
+        "group": "B",
+        "time_block": "Night",
+        "day_type": "Weekend",
+        "count": 41,
+        "within_group_share_pct": 4.77,
+        "group_n": 860
+      },
+      {
+        "group": "B",
+        "time_block": "Morning",
+        "day_type": "Weekday",
+        "count": 110,
+        "within_group_share_pct": 12.79,
+        "group_n": 860
+      },
+      {
+        "group": "B",
+        "time_block": "Morning",
+        "day_type": "Weekend",
+        "count": 62,
+        "within_group_share_pct": 7.21,
+        "group_n": 860
+      },
+      {
+        "group": "B",
+        "time_block": "Afternoon",
+        "day_type": "Weekday",
+        "count": 216,
+        "within_group_share_pct": 25.12,
+        "group_n": 860
+      },
+      {
+        "group": "B",
+        "time_block": "Afternoon",
+        "day_type": "Weekend",
+        "count": 77,
+        "within_group_share_pct": 8.95,
+        "group_n": 860
+      },
+      {
+        "group": "B",
+        "time_block": "Evening",
+        "day_type": "Weekday",
+        "count": 242,
+        "within_group_share_pct": 28.14,
+        "group_n": 860
+      },
+      {
+        "group": "B",
+        "time_block": "Evening",
+        "day_type": "Weekend",
+        "count": 78,
+        "within_group_share_pct": 9.07,
+        "group_n": 860
+      },
+      {
+        "group": "C",
+        "time_block": "Night",
+        "day_type": "Weekday",
+        "count": 607,
+        "within_group_share_pct": 4.49,
+        "group_n": 13528
+      },
+      {
+        "group": "C",
+        "time_block": "Night",
+        "day_type": "Weekend",
+        "count": 542,
+        "within_group_share_pct": 4.01,
+        "group_n": 13528
+      },
+      {
+        "group": "C",
+        "time_block": "Morning",
+        "day_type": "Weekday",
+        "count": 2793,
+        "within_group_share_pct": 20.65,
+        "group_n": 13528
+      },
+      {
+        "group": "C",
+        "time_block": "Morning",
+        "day_type": "Weekend",
+        "count": 618,
+        "within_group_share_pct": 4.57,
+        "group_n": 13528
+      },
+      {
+        "group": "C",
+        "time_block": "Afternoon",
+        "day_type": "Weekday",
+        "count": 3931,
+        "within_group_share_pct": 29.06,
+        "group_n": 13528
+      },
+      {
+        "group": "C",
+        "time_block": "Afternoon",
+        "day_type": "Weekend",
+        "count": 1027,
+        "within_group_share_pct": 7.59,
+        "group_n": 13528
+      },
+      {
+        "group": "C",
+        "time_block": "Evening",
+        "day_type": "Weekday",
+        "count": 3044,
+        "within_group_share_pct": 22.5,
+        "group_n": 13528
+      },
+      {
+        "group": "C",
+        "time_block": "Evening",
+        "day_type": "Weekend",
+        "count": 966,
+        "within_group_share_pct": 7.14,
+        "group_n": 13528
+      }
+    ]
+  }
+}

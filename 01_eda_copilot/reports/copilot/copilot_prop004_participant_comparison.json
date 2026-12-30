@@ -1,0 +1,400 @@
+{
+  "dataset": "processed\\traffic_accidents_working.csv",
+  "unit": "person record",
+  "groups": {
+    "A": "Cyclist person records (is_cyclist == True).",
+    "B_minus_A": "Person records in bicycle-involved accidents that are not flagged as cyclist records (is_bicycle_accident == True and is_cyclist == False)."
+  },
+  "denominators": {
+    "A": 959,
+    "B_minus_A": 568
+  },
+  "small_category_threshold": 10,
+  "small_category_policy": "Within each variable and group, categories with fewer than 10 records are combined as Other/rare; Missing and Desconocido remain distinct.",
+  "severity_missingness": {
+    "A": {
+      "group_label": "Cyclists (A)",
+      "group_denominator": 959,
+      "missing_severity": 138,
+      "missing_share_pct": 14.39,
+      "recorded_severity_denominator": 821
+    },
+    "B_minus_A": {
+      "group_label": "Other participants in bicycle-involved accidents (B−A)",
+      "group_denominator": 568,
+      "missing_severity": 143,
+      "missing_share_pct": 25.18,
+      "recorded_severity_denominator": 425
+    }
+  },
+  "variables": {
+    "tipo_persona": {
+      "A": {
+        "group_denominator": 959,
+        "share_denominator": 959,
+        "missing_count": 0,
+        "unknown_count": 0,
+        "merged_categories": {
+          "Pasajero": 4
+        },
+        "categories": {
+          "Conductor": {
+            "count": 887,
+            "within_group_share_pct": 92.49,
+            "denominator": 959
+          },
+          "Peatón": {
+            "count": 68,
+            "within_group_share_pct": 7.09,
+            "denominator": 959
+          },
+          "Other/rare": {
+            "count": 4,
+            "within_group_share_pct": 0.42,
+            "denominator": 959
+          }
+        }
+      },
+      "B_minus_A": {
+        "group_denominator": 568,
+        "share_denominator": 568,
+        "missing_count": 0,
+        "unknown_count": 0,
+        "merged_categories": {
+          "Peatón": 3
+        },
+        "categories": {
+          "Conductor": {
+            "count": 496,
+            "within_group_share_pct": 87.32,
+            "denominator": 568
+          },
+          "Pasajero": {
+            "count": 69,
+            "within_group_share_pct": 12.15,
+            "denominator": 568
+          },
+          "Other/rare": {
+            "count": 3,
+            "within_group_share_pct": 0.53,
+            "denominator": 568
+          }
+        }
+      }
+    },
+    "rango_edad": {
+      "A": {
+        "group_denominator": 959,
+        "share_denominator": 959,
+        "missing_count": 0,
+        "unknown_count": 20,
+        "merged_categories": {
+          "De 70 a 74 años": 9,
+          "Menor de 5 años": 6,
+          "De 6 a 9 años": 3
+        },
+        "categories": {
+          "De 25 a 29 años": {
+            "count": 142,
+            "within_group_share_pct": 14.81,
+            "denominator": 959
+          },
+          "De 30 a 34 años": {
+            "count": 126,
+            "within_group_share_pct": 13.14,
+            "denominator": 959
+          },
+          "De 21 a 24 años": {
+            "count": 121,
+            "within_group_share_pct": 12.62,
+            "denominator": 959
+          },
+          "De 18 a 20 años": {
+            "count": 76,
+            "within_group_share_pct": 7.92,
+            "denominator": 959
+          },
+          "De 40 a 44 años": {
+            "count": 72,
+            "within_group_share_pct": 7.51,
+            "denominator": 959
+          },
+          "De 35 a 39 años": {
+            "count": 72,
+            "within_group_share_pct": 7.51,
+            "denominator": 959
+          },
+          "De 50 a 54 años": {
+            "count": 57,
+            "within_group_share_pct": 5.94,
+            "denominator": 959
+          },
+          "De 45 a 49 años": {
+            "count": 49,
+            "within_group_share_pct": 5.11,
+            "denominator": 959
+          },
+          "De 15 a 17 años": {
+            "count": 45,
+            "within_group_share_pct": 4.69,
+            "denominator": 959
+          },
+          "De 55 a 59 años": {
+            "count": 44,
+            "within_group_share_pct": 4.59,
+            "denominator": 959
+          },
+          "De 60 a 64 años": {
+            "count": 40,
+            "within_group_share_pct": 4.17,
+            "denominator": 959
+          },
+          "De 10 a 14 años": {
+            "count": 29,
+            "within_group_share_pct": 3.02,
+            "denominator": 959
+          },
+          "De 65 a 69 años": {
+            "count": 28,
+            "within_group_share_pct": 2.92,
+            "denominator": 959
+          },
+          "Más de 74 años": {
+            "count": 20,
+            "within_group_share_pct": 2.09,
+            "denominator": 959
+          },
+          "Desconocido": {
+            "count": 20,
+            "within_group_share_pct": 2.09,
+            "denominator": 959
+          },
+          "Other/rare": {
+            "count": 18,
+            "within_group_share_pct": 1.88,
+            "denominator": 959
+          }
+        }
+      },
+      "B_minus_A": {
+        "group_denominator": 568,
+        "share_denominator": 568,
+        "missing_count": 0,
+        "unknown_count": 58,
+        "merged_categories": {
+          "De 15 a 17 años": 5,
+          "De 10 a 14 años": 2,
+          "De 6 a 9 años": 2,
+          "Menor de 5 años": 2
+        },
+        "categories": {
+          "De 40 a 44 años": {
+            "count": 66,
+            "within_group_share_pct": 11.62,
+            "denominator": 568
+          },
+          "De 50 a 54 años": {
+            "count": 61,
+            "within_group_share_pct": 10.74,
+            "denominator": 568
+          },
+          "Desconocido": {
+            "count": 58,
+            "within_group_share_pct": 10.21,
+            "denominator": 568
+          },
+          "De 45 a 49 años": {
+            "count": 56,
+            "within_group_share_pct": 9.86,
+            "denominator": 568
+          },
+          "De 35 a 39 años": {
+            "count": 56,
+            "within_group_share_pct": 9.86,
+            "denominator": 568
+          },
+          "De 55 a 59 años": {
+            "count": 49,
+            "within_group_share_pct": 8.63,
+            "denominator": 568
+          },
+          "De 25 a 29 años": {
+            "count": 40,
+            "within_group_share_pct": 7.04,
+            "denominator": 568
+          },
+          "De 60 a 64 años": {
+            "count": 35,
+            "within_group_share_pct": 6.16,
+            "denominator": 568
+          },
+          "De 30 a 34 años": {
+            "count": 34,
+            "within_group_share_pct": 5.99,
+            "denominator": 568
+          },
+          "De 21 a 24 años": {
+            "count": 30,
+            "within_group_share_pct": 5.28,
+            "denominator": 568
+          },
+          "De 65 a 69 años": {
+            "count": 27,
+            "within_group_share_pct": 4.75,
+            "denominator": 568
+          },
+          "Más de 74 años": {
+            "count": 18,
+            "within_group_share_pct": 3.17,
+            "denominator": 568
+          },
+          "De 70 a 74 años": {
+            "count": 16,
+            "within_group_share_pct": 2.82,
+            "denominator": 568
+          },
+          "De 18 a 20 años": {
+            "count": 11,
+            "within_group_share_pct": 1.94,
+            "denominator": 568
+          },
+          "Other/rare": {
+            "count": 11,
+            "within_group_share_pct": 1.94,
+            "denominator": 568
+          }
+        }
+      }
+    },
+    "sexo": {
+      "A": {
+        "group_denominator": 959,
+        "share_denominator": 959,
+        "missing_count": 0,
+        "unknown_count": 20,
+        "merged_categories": {},
+        "categories": {
+          "Hombre": {
+            "count": 731,
+            "within_group_share_pct": 76.23,
+            "denominator": 959
+          },
+          "Mujer": {
+            "count": 208,
+            "within_group_share_pct": 21.69,
+            "denominator": 959
+          },
+          "Desconocido": {
+            "count": 20,
+            "within_group_share_pct": 2.09,
+            "denominator": 959
+          }
+        }
+      },
+      "B_minus_A": {
+        "group_denominator": 568,
+        "share_denominator": 568,
+        "missing_count": 0,
+        "unknown_count": 56,
+        "merged_categories": {},
+        "categories": {
+          "Hombre": {
+            "count": 366,
+            "within_group_share_pct": 64.44,
+            "denominator": 568
+          },
+          "Mujer": {
+            "count": 146,
+            "within_group_share_pct": 25.7,
+            "denominator": 568
+          },
+          "Desconocido": {
+            "count": 56,
+            "within_group_share_pct": 9.86,
+            "denominator": 568
+          }
+        }
+      }
+    },
+    "lesividad": {
+      "A": {
+        "group_denominator": 959,
+        "share_denominator": 821,
+        "missing_count": 138,
+        "unknown_count": 0,
+        "merged_categories": {},
+        "categories": {
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "count": 271,
+            "within_group_share_pct": 33.01,
+            "denominator": 821
+          },
+          "Atención en urgencias sin posterior ingreso": {
+            "count": 135,
+            "within_group_share_pct": 16.44,
+            "denominator": 821
+          },
+          "Ingreso inferior o igual a 24 horas": {
+            "count": 132,
+            "within_group_share_pct": 16.08,
+            "denominator": 821
+          },
+          "Sin asistencia sanitaria": {
+            "count": 131,
+            "within_group_share_pct": 15.96,
+            "denominator": 821
+          },
+          "Asistencia sanitaria inmediata en centro de salud o mutua": {
+            "count": 91,
+            "within_group_share_pct": 11.08,
+            "denominator": 821
+          },
+          "Asistencia sanitaria ambulatoria con posterioridad": {
+            "count": 41,
+            "within_group_share_pct": 4.99,
+            "denominator": 821
+          },
+          "Ingreso superior a 24 horas": {
+            "count": 20,
+            "within_group_share_pct": 2.44,
+            "denominator": 821
+          }
+        }
+      },
+      "B_minus_A": {
+        "group_denominator": 568,
+        "share_denominator": 425,
+        "missing_count": 143,
+        "unknown_count": 0,
+        "merged_categories": {
+          "Ingreso inferior o igual a 24 horas": 5,
+          "Ingreso superior a 24 horas": 4,
+          "Atención en urgencias sin posterior ingreso": 3,
+          "Asistencia sanitaria inmediata en centro de salud o mutua": 2,
+          "Asistencia sanitaria ambulatoria con posterioridad": 1
+        },
+        "categories": {
+          "Sin asistencia sanitaria": {
+            "count": 389,
+            "within_group_share_pct": 91.53,
+            "denominator": 425
+          },
+          "Asistencia sanitaria sólo en el lugar del accidente": {
+            "count": 21,
+            "within_group_share_pct": 4.94,
+            "denominator": 425
+          },
+          "Other/rare": {
+            "count": 15,
+            "within_group_share_pct": 3.53,
+            "denominator": 425
+          }
+        }
+      }
+    }
+  },
+  "partition_checks": {
+    "cyclists_are_within_bicycle_involved_reports": true,
+    "A_plus_B_minus_A_equals_all_bicycle_involved_person_records": true
+  }
+}

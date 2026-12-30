@@ -1,0 +1,13 @@
+# generated files (rebuilt automatically)
+02_dashboard_and_assistant/accidents.duckdb
+02_dashboard_and_assistant/knowledge.index
+02_dashboard_and_assistant/knowledge.hash
+02_dashboard_and_assistant/chunks.json
+02_dashboard_and_assistant/results/
+docs/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.venv/
+.DS_Store

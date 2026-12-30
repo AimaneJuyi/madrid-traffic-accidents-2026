@@ -1,0 +1,33 @@
+﻿contrast,group,group_label,person_records,missing_severity,missing_severity_percent,severity_recorded_denominator,severity_category,category_count,category_share_percent
+A_vs_C,A,Cyclists (A),959,138,14.3900,821,Asistencia sanitaria ambulatoria con posterioridad,41,4.9939
+A_vs_C,A,Cyclists (A),959,138,14.3900,821,Asistencia sanitaria inmediata en centro de salud o mutua,91,11.0840
+A_vs_C,A,Cyclists (A),959,138,14.3900,821,Asistencia sanitaria sólo en el lugar del accidente,271,33.0085
+A_vs_C,A,Cyclists (A),959,138,14.3900,821,Atención en urgencias sin posterior ingreso,135,16.4434
+A_vs_C,A,Cyclists (A),959,138,14.3900,821,Fallecido 24 horas,0,0.0000
+A_vs_C,A,Cyclists (A),959,138,14.3900,821,Ingreso inferior o igual a 24 horas,132,16.0780
+A_vs_C,A,Cyclists (A),959,138,14.3900,821,Ingreso superior a 24 horas,20,2.4361
+A_vs_C,A,Cyclists (A),959,138,14.3900,821,Sin asistencia sanitaria,131,15.9562
+A_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Asistencia sanitaria ambulatoria con posterioridad,281,1.6151
+A_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Asistencia sanitaria inmediata en centro de salud o mutua,586,3.3682
+A_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Asistencia sanitaria sólo en el lugar del accidente,3290,18.9102
+A_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Atención en urgencias sin posterior ingreso,778,4.4718
+A_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Fallecido 24 horas,12,0.0690
+A_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Ingreso inferior o igual a 24 horas,1065,6.1214
+A_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Ingreso superior a 24 horas,317,1.8220
+A_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Sin asistencia sanitaria,11069,63.6223
+B_vs_C,B,People in bicycle-involved accidents (B),1527,281,18.4021,1246,Asistencia sanitaria ambulatoria con posterioridad,42,3.3708
+B_vs_C,B,People in bicycle-involved accidents (B),1527,281,18.4021,1246,Asistencia sanitaria inmediata en centro de salud o mutua,93,7.4639
+B_vs_C,B,People in bicycle-involved accidents (B),1527,281,18.4021,1246,Asistencia sanitaria sólo en el lugar del accidente,292,23.4350
+B_vs_C,B,People in bicycle-involved accidents (B),1527,281,18.4021,1246,Atención en urgencias sin posterior ingreso,138,11.0754
+B_vs_C,B,People in bicycle-involved accidents (B),1527,281,18.4021,1246,Fallecido 24 horas,0,0.0000
+B_vs_C,B,People in bicycle-involved accidents (B),1527,281,18.4021,1246,Ingreso inferior o igual a 24 horas,137,10.9952
+B_vs_C,B,People in bicycle-involved accidents (B),1527,281,18.4021,1246,Ingreso superior a 24 horas,24,1.9262
+B_vs_C,B,People in bicycle-involved accidents (B),1527,281,18.4021,1246,Sin asistencia sanitaria,520,41.7335
+B_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Asistencia sanitaria ambulatoria con posterioridad,281,1.6151
+B_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Asistencia sanitaria inmediata en centro de salud o mutua,586,3.3682
+B_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Asistencia sanitaria sólo en el lugar del accidente,3290,18.9102
+B_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Atención en urgencias sin posterior ingreso,778,4.4718
+B_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Fallecido 24 horas,12,0.0690
+B_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Ingreso inferior o igual a 24 horas,1065,6.1214
+B_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Ingreso superior a 24 horas,317,1.8220
+B_vs_C,C,People in other accidents (C),31795,14397,45.2807,17398,Sin asistencia sanitaria,11069,63.6223

@@ -1,0 +1,375 @@
+{
+  "input": {
+    "path": "processed\\traffic_accidents_working.csv",
+    "sha256": "a8f1ed4a5c372303041a7c96f3d1cf01058ef5f458792742e893ddebcc36924b",
+    "source_person_records": 33322
+  },
+  "rq004": {
+    "unit": "one distinct accident report, num_expediente",
+    "groups": {
+      "B": "Accident reports whose ID appears in the bicycle file.",
+      "C": "General-file accident reports whose ID does not appear in the bicycle file."
+    },
+    "total_accident_reports": 14388,
+    "analyses": {
+      "weather": {
+        "unit": "accident report",
+        "variable": "estado_meteorológico",
+        "groups": {
+          "B": {
+            "label": "Bicycle-involved accidents (B)",
+            "denominator": 860,
+            "missing_count": 35,
+            "missing_percent": 4.0698,
+            "explicit_unknown_count": 2,
+            "explicit_unknown_percent": 0.2326,
+            "counts": {
+              "Despejado": 694,
+              "Lluvia débil": 60,
+              "Nublado": 47,
+              "(Missing)": 35,
+              "LLuvia intensa": 22,
+              "Se desconoce": 2
+            },
+            "shares_percent": {
+              "Despejado": 80.6977,
+              "Lluvia débil": 6.9767,
+              "Nublado": 5.4651,
+              "(Missing)": 4.0698,
+              "LLuvia intensa": 2.5581,
+              "Se desconoce": 0.2326
+            }
+          },
+          "C": {
+            "label": "Other accidents (C)",
+            "denominator": 13528,
+            "missing_count": 1776,
+            "missing_percent": 13.1283,
+            "explicit_unknown_count": 116,
+            "explicit_unknown_percent": 0.8575,
+            "counts": {
+              "Despejado": 9499,
+              "(Missing)": 1776,
+              "Lluvia débil": 968,
+              "Nublado": 933,
+              "LLuvia intensa": 219,
+              "Se desconoce": 116,
+              "Nevando": 13,
+              "Granizando": 4
+            },
+            "shares_percent": {
+              "Despejado": 70.2173,
+              "(Missing)": 13.1283,
+              "Lluvia débil": 7.1555,
+              "Nublado": 6.8968,
+              "LLuvia intensa": 1.6189,
+              "Se desconoce": 0.8575,
+              "Nevando": 0.0961,
+              "Granizando": 0.0296
+            }
+          }
+        },
+        "categories": [
+          "(Missing)",
+          "Despejado",
+          "Granizando",
+          "Lluvia débil",
+          "LLuvia intensa",
+          "Nevando",
+          "Nublado",
+          "Se desconoce"
+        ],
+        "chart": "reports/rq004_weather.html"
+      },
+      "accident_type": {
+        "unit": "accident report",
+        "variable": "tipo_accidente",
+        "groups": {
+          "B": {
+            "label": "Bicycle-involved accidents (B)",
+            "denominator": 860,
+            "missing_count": 0,
+            "missing_percent": 0.0,
+            "explicit_unknown_count": 0,
+            "explicit_unknown_percent": 0.0,
+            "counts": {
+              "Caída": 315,
+              "Colisión fronto-lateral": 186,
+              "Alcance": 125,
+              "Colisión lateral": 84,
+              "Atropello a persona": 56,
+              "Otro": 31,
+              "Colisión frontal": 31,
+              "Choque contra obstáculo fijo": 22,
+              "Atropello a animal": 7,
+              "Colisión múltiple": 3
+            },
+            "shares_percent": {
+              "Caída": 36.6279,
+              "Colisión fronto-lateral": 21.6279,
+              "Alcance": 14.5349,
+              "Colisión lateral": 9.7674,
+              "Atropello a persona": 6.5116,
+              "Otro": 3.6047,
+              "Colisión frontal": 3.6047,
+              "Choque contra obstáculo fijo": 2.5581,
+              "Atropello a animal": 0.814,
+              "Colisión múltiple": 0.3488
+            }
+          },
+          "C": {
+            "label": "Other accidents (C)",
+            "denominator": 13528,
+            "missing_count": 2,
+            "missing_percent": 0.0148,
+            "explicit_unknown_count": 0,
+            "explicit_unknown_percent": 0.0,
+            "counts": {
+              "Colisión fronto-lateral": 3215,
+              "Alcance": 2751,
+              "Colisión lateral": 2170,
+              "Choque contra obstáculo fijo": 1942,
+              "Caída": 915,
+              "Atropello a persona": 817,
+              "Otro": 808,
+              "Colisión múltiple": 385,
+              "Colisión frontal": 285,
+              "Solo salida de la vía": 126,
+              "Vuelco": 67,
+              "Atropello a animal": 43,
+              "Despeñamiento": 2,
+              "(Missing)": 2
+            },
+            "shares_percent": {
+              "Colisión fronto-lateral": 23.7655,
+              "Alcance": 20.3356,
+              "Colisión lateral": 16.0408,
+              "Choque contra obstáculo fijo": 14.3554,
+              "Caída": 6.7637,
+              "Atropello a persona": 6.0393,
+              "Otro": 5.9728,
+              "Colisión múltiple": 2.8459,
+              "Colisión frontal": 2.1067,
+              "Solo salida de la vía": 0.9314,
+              "Vuelco": 0.4953,
+              "Atropello a animal": 0.3179,
+              "Despeñamiento": 0.0148,
+              "(Missing)": 0.0148
+            }
+          }
+        },
+        "categories": [
+          "(Missing)",
+          "Alcance",
+          "Atropello a animal",
+          "Atropello a persona",
+          "Caída",
+          "Choque contra obstáculo fijo",
+          "Colisión frontal",
+          "Colisión fronto-lateral",
+          "Colisión lateral",
+          "Colisión múltiple",
+          "Despeñamiento",
+          "Otro",
+          "Solo salida de la vía",
+          "Vuelco"
+        ],
+        "chart": "reports/rq004_accident_type.html"
+      }
+    },
+    "chart_justification": {
+      "weather": "Grouped horizontal percentage bars compare within-group composition for unequal group sizes; long labels remain readable, and counts appear on hover.",
+      "accident_type": "Grouped horizontal percentage bars allow direct comparison of accident-type composition between B and C without raw-count dominance."
+    }
+  },
+  "rq005": {
+    "unit": "one person record",
+    "groups": {
+      "A": "Person rows whose vehicle type is bicycle or EPAC (is_cyclist).",
+      "C": "Person rows whose accident report ID is absent from the bicycle file."
+    },
+    "total_person_records": 33322,
+    "analyses": {
+      "age_range": {
+        "unit": "person record",
+        "variable": "rango_edad",
+        "groups": {
+          "A": {
+            "label": "Cyclists (A)",
+            "denominator": 959,
+            "missing_count": 0,
+            "missing_percent": 0.0,
+            "explicit_unknown_count": 20,
+            "explicit_unknown_percent": 2.0855,
+            "counts": {
+              "De 25 a 29 años": 142,
+              "De 30 a 34 años": 126,
+              "De 21 a 24 años": 121,
+              "De 18 a 20 años": 76,
+              "De 40 a 44 años": 72,
+              "De 35 a 39 años": 72,
+              "De 50 a 54 años": 57,
+              "De 45 a 49 años": 49,
+              "De 15 a 17 años": 45,
+              "De 55 a 59 años": 44,
+              "De 60 a 64 años": 40,
+              "De 10 a 14 años": 29,
+              "De 65 a 69 años": 28,
+              "Más de 74 años": 20,
+              "Desconocido": 20,
+              "De 70 a 74 años": 9,
+              "Menor de 5 años": 6,
+              "De 6 a 9 años": 3
+            },
+            "shares_percent": {
+              "De 25 a 29 años": 14.8071,
+              "De 30 a 34 años": 13.1387,
+              "De 21 a 24 años": 12.6173,
+              "De 18 a 20 años": 7.9249,
+              "De 40 a 44 años": 7.5078,
+              "De 35 a 39 años": 7.5078,
+              "De 50 a 54 años": 5.9437,
+              "De 45 a 49 años": 5.1095,
+              "De 15 a 17 años": 4.6924,
+              "De 55 a 59 años": 4.5881,
+              "De 60 a 64 años": 4.171,
+              "De 10 a 14 años": 3.024,
+              "De 65 a 69 años": 2.9197,
+              "Más de 74 años": 2.0855,
+              "Desconocido": 2.0855,
+              "De 70 a 74 años": 0.9385,
+              "Menor de 5 años": 0.6257,
+              "De 6 a 9 años": 0.3128
+            }
+          },
+          "C": {
+            "label": "People in other accidents (C)",
+            "denominator": 31795,
+            "missing_count": 0,
+            "missing_percent": 0.0,
+            "explicit_unknown_count": 3711,
+            "explicit_unknown_percent": 11.6716,
+            "counts": {
+              "Desconocido": 3711,
+              "De 45 a 49 años": 3162,
+              "De 30 a 34 años": 3056,
+              "De 50 a 54 años": 3052,
+              "De 25 a 29 años": 3023,
+              "De 40 a 44 años": 2892,
+              "De 35 a 39 años": 2814,
+              "De 55 a 59 años": 2321,
+              "De 21 a 24 años": 2015,
+              "De 60 a 64 años": 1652,
+              "De 18 a 20 años": 913,
+              "De 65 a 69 años": 854,
+              "Más de 74 años": 812,
+              "De 70 a 74 años": 506,
+              "De 10 a 14 años": 291,
+              "Menor de 5 años": 276,
+              "De 15 a 17 años": 255,
+              "De 6 a 9 años": 190
+            },
+            "shares_percent": {
+              "Desconocido": 11.6716,
+              "De 45 a 49 años": 9.945,
+              "De 30 a 34 años": 9.6116,
+              "De 50 a 54 años": 9.599,
+              "De 25 a 29 años": 9.5078,
+              "De 40 a 44 años": 9.0958,
+              "De 35 a 39 años": 8.8504,
+              "De 55 a 59 años": 7.2999,
+              "De 21 a 24 años": 6.3375,
+              "De 60 a 64 años": 5.1958,
+              "De 18 a 20 años": 2.8715,
+              "De 65 a 69 años": 2.686,
+              "Más de 74 años": 2.5539,
+              "De 70 a 74 años": 1.5914,
+              "De 10 a 14 años": 0.9152,
+              "Menor de 5 años": 0.8681,
+              "De 15 a 17 años": 0.802,
+              "De 6 a 9 años": 0.5976
+            }
+          }
+        },
+        "categories": [
+          "Menor de 5 años",
+          "De 6 a 9 años",
+          "De 10 a 14 años",
+          "De 15 a 17 años",
+          "De 18 a 20 años",
+          "De 21 a 24 años",
+          "De 25 a 29 años",
+          "De 30 a 34 años",
+          "De 35 a 39 años",
+          "De 40 a 44 años",
+          "De 45 a 49 años",
+          "De 50 a 54 años",
+          "De 55 a 59 años",
+          "De 60 a 64 años",
+          "De 65 a 69 años",
+          "De 70 a 74 años",
+          "Más de 74 años",
+          "Desconocido"
+        ],
+        "chart": "reports/rq005_age_range.html"
+      },
+      "sex": {
+        "unit": "person record",
+        "variable": "sexo",
+        "groups": {
+          "A": {
+            "label": "Cyclists (A)",
+            "denominator": 959,
+            "missing_count": 0,
+            "missing_percent": 0.0,
+            "explicit_unknown_count": 20,
+            "explicit_unknown_percent": 2.0855,
+            "counts": {
+              "Hombre": 731,
+              "Mujer": 208,
+              "Desconocido": 20
+            },
+            "shares_percent": {
+              "Hombre": 76.2252,
+              "Mujer": 21.6893,
+              "Desconocido": 2.0855
+            }
+          },
+          "C": {
+            "label": "People in other accidents (C)",
+            "denominator": 31795,
+            "missing_count": 0,
+            "missing_percent": 0.0,
+            "explicit_unknown_count": 3656,
+            "explicit_unknown_percent": 11.4987,
+            "counts": {
+              "Hombre": 18877,
+              "Mujer": 9262,
+              "Desconocido": 3656
+            },
+            "shares_percent": {
+              "Hombre": 59.371,
+              "Mujer": 29.1304,
+              "Desconocido": 11.4987
+            }
+          }
+        },
+        "categories": [
+          "Hombre",
+          "Mujer",
+          "Desconocido"
+        ],
+        "chart": "reports/rq005_sex.html"
+      }
+    },
+    "chart_justification": {
+      "age_range": "Grouped horizontal percentage bars compare age composition with an explicitly ordered age axis; Desconocido and missing remain separate.",
+      "sex": "Grouped horizontal percentage bars compare the small number of nominal sex categories; Desconocido and missing remain separately visible."
+    }
+  },
+  "denominator_note": "All displayed category percentages use the full group denominator. Missing categories are shown separately in the charts and tables; Desconocido or Se desconoce labels are not treated as missing.",
+  "artifacts": {
+    "details_csv": "reports/rq004_rq005_distributions.csv",
+    "summary_json": "reports/rq004_rq005_summary.json"
+  }
+}
