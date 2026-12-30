@@ -1,16 +1,16 @@
-# Copilot-Mode Analysis Report
+﻿# Copilot-Mode Analysis Report
 
 ## 1. Context
 
 This session concerned a visual exploratory analysis of Madrid Municipal Police traffic accident records for 2026. The project documentation describes a partial-year dataset covering 1 January through 31 August 2026, with one row per person involved; multiple rows may share the same accident report identifier (`num_expediente`). The working dataset used for the approved analyses was `processed/traffic_accidents_working.csv`.
 
-The copilot first proposed three possible explorations. These proposals were not analyses and were not run before student approval:
+The copilot first proposed three possible explorations. These proposals were not analyses and were not run before user approval:
 
-| Proposal | AI proposal | Student decision |
+| Proposal | AI proposal | User decision |
 |---|---|---|
 | PROP-001 | Exposure-adjusted district/hour patterns, using cycling or traffic volume as exposure where available. | **Rejected.** No cycling/traffic-volume exposure data were available, external sources were out of scope, and risk wording would be unsupported. Recorded in DEC-012. |
-| PROP-002 | Severity by accident context and rider profile, including accident type, weather, and rider characteristics. | **Accepted.** The student specified A (cyclist person records) versus C (non-bicycle-accident person records), explicit denominators, separate severity missingness reporting, and merging/marking small cells. The rider-profile component was **accepted, initially not executed, then executed in a follow-up request** (DEC-016). |
-| PROP-003 | Time-by-district/day interactions. | **Accepted with changes.** The student merged its useful temporal component with PROP-001, approved four time blocks and weekday/weekend comparisons, required counts and within-group shares, and prohibited risk claims. |
+| PROP-002 | Severity by accident context and rider profile, including accident type, weather, and rider characteristics. | **Accepted.** The user specified A (cyclist person records) versus C (non-bicycle-accident person records), explicit denominators, separate severity missingness reporting, and merging/marking small cells. The rider-profile component was **accepted, initially not executed, then executed in a follow-up request** (DEC-016). |
+| PROP-003 | Time-by-district/day interactions. | **Accepted with changes.** The user merged its useful temporal component with PROP-001, approved four time blocks and weekday/weekend comparisons, required counts and within-group shares, and prohibited risk claims. |
 
 The accepted analyses were implemented and saved in [copilot_followup_analysis.py](../../src/copilot_followup_analysis.py). This report documents the saved outputs; it does not rerun or extend those analyses.
 
@@ -90,9 +90,9 @@ Outputs: [age chart](./copilot_rider_profile_rango_edad.html), [sex chart](./cop
 
 After reviewing prior results including the rider profile, the AI proposed:
 
-| Proposal | Proposal scope | Student decision and reason |
+| Proposal | Proposal scope | User decision and reason |
 |---|---|---|
-| PROP-004 | Compare cyclists A with B−A (participants in bicycle-involved accidents not flagged as cyclists) for person role, age, sex, and recorded severity. | **Accepted and executed.** The student required person-level counts, within-group shares and denominators, separate severity missingness, merging categories under 10, and no risk claims. |
+| PROP-004 | Compare cyclists A with B−A (participants in bicycle-involved accidents not flagged as cyclists) for person role, age, sex, and recorded severity. | **Accepted and executed.** The user required person-level counts, within-group shares and denominators, separate severity missingness, merging categories under 10, and no risk claims. |
 | PROP-005 | Examine the joint age-by-sex profile for A versus C. | **Rejected.** With 959 cyclist records, most age-by-sex cells were expected to have fewer than 10 records and add little beyond the separate age and sex charts. |
 | PROP-006 | Describe recorded severity across age ranges for A versus C. | **Rejected.** Severity is missing for 14.39% of A and 45.28% of C; age-by-severity cells were expected to be too small and unreliable. |
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository supports a master's-level visual exploratory data analysis (EDA) of traffic accidents in Madrid, with particular attention to bicycle-involved accidents. It is designed for a human-controlled workflow combining a reactive assistant mode and a proactive copilot mode.
+This repository provides a visual exploratory data analysis (EDA) of traffic accidents in Madrid, with particular attention to bicycle-involved accidents. It uses a human-controlled workflow combining a reactive assistant mode and a proactive copilot mode.
 
 The primary goal is to compare bicycle-involved accidents with other traffic accidents using reproducible Python analyses, Plotly visualizations, and traceable findings.
 
@@ -22,7 +22,7 @@ Do not treat any `[PENDING]` or `[PENDIENTE]` field as verified. State what rema
 
 ### Assistant mode - default
 
-- Execute the student's specific request.
+- Execute the user's specific request.
 - Do not expand the request into unrelated hypotheses.
 - Ask for clarification only when necessary to prevent a wrong or misleading result.
 - Verify columns, units, filtering rules, denominators, and observation units before calculating.
@@ -34,8 +34,8 @@ Do not treat any `[PENDING]` or `[PENDIENTE]` field as verified. State what rema
 - After a requested analysis has a verified result, propose no more than three follow-up analyses.
 - Prioritize proposals using relevance, novelty, feasibility, and potential information gain.
 - Use `protocols/copilot.md` to structure proposals.
-- Do not execute a proposal unless the student explicitly approves it.
-- If the student says "only the result", "assistant mode", or "no suggestions", do not add proposals.
+- Do not execute a proposal unless the user explicitly approves it.
+- If the user says "only the result", "assistant mode", or "no suggestions", do not add proposals.
 
 ## Dataset and Analysis Rules
 
@@ -46,7 +46,7 @@ Do not treat any `[PENDING]` or `[PENDIENTE]` field as verified. State what rema
 - Keep all transformations, filters, and analytical decisions reproducible.
 - Use the semicolon delimiter and UTF-8 with BOM (`utf-8-sig`) for the two CSV files in `data/`.
 - The decimal separator in UTM coordinate fields is a comma.
-- Keep unknown or missing categories visible unless the student approves a specific exclusion.
+- Keep unknown or missing categories visible unless the user approves a specific exclusion.
 - Do not impute missing data silently.
 - Do not infer causality from descriptive differences.
 - Do not present apparent differences as statistically significant unless an appropriate method is used.

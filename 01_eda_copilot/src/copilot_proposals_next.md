@@ -1,6 +1,6 @@
-# Copilot-Mode: Next Exploration Proposals
+﻿# Copilot-Mode: Next Exploration Proposals
 
-These are proposals only. No data were reprocessed, no calculations were run, and no plots were generated for them. Each requires explicit student approval before execution.
+These are proposals only. No data were reprocessed, no calculations were run, and no plots were generated for them. Each requires explicit user approval before execution.
 
 ## Evidence reviewed
 

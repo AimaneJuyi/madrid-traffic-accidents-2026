@@ -1,4 +1,4 @@
-# Copilot-mode proposals
+﻿# Copilot-mode proposals
 
 This document consolidates the next three exploration ideas recommended after reviewing the verified findings and report artifacts in `findings/` and `reports/`.
 
@@ -38,4 +38,4 @@ Priority: Medium
 2. PROP-002 — because severity is central to the public-safety narrative and the current findings suggest that context matters.
 3. PROP-003 — because it turns the existing district and temporal evidence into a more actionable spatiotemporal view without adding external datasets.
 
-These three proposals remain within the project scope and the available data, and each can be executed with reproducible scripts and visualizations once the student approves them.
+These three proposals remain within the project scope and the available data, and each can be executed with reproducible scripts and visualizations once the user approves them.

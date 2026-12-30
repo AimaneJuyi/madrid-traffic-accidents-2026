@@ -2,7 +2,7 @@
 
 This repository contains a visual exploratory data analysis of traffic accidents in Madrid, with a specific comparison of bicycle-involved accidents and other traffic accidents.
 
-The project combines reproducible Python analysis, Plotly visualizations, documented hypotheses, and controlled use of AI coding assistants. It is intended for an academic EDA workflow rather than for operational or causal decision-making.
+The project combines reproducible Python analysis, Plotly visualizations, documented hypotheses, and controlled use of AI coding assistants. It is intended for an analytical portfolio workflow rather than for operational or causal decision-making.
 
 ## Project Goal
 
